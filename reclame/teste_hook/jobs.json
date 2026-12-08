@@ -1,0 +1,10 @@
+{
+ "col_h2_colon_incarcat": {"parts": [{"src": "col2/col_trei_zile", "to": 3.40}, {"src": "col2/col_seara", "from": 7.98}]},
+ "col_h3_laxative":       {"parts": [{"src": "col2/col_laxative", "to": 5.37}, {"src": "col2/col_seara", "from": 7.98}]},
+ "col_h4_sarbatori":      {"parts": [{"src": "col2/col_sarbatori", "to": 5.36}, {"src": "col2/col_seara", "from": 7.98}]},
+ "col_h5_blugi":          {"parts": [{"src": "col2/col_seara"}], "card": "BLUGII TE STRÂNG SPRE SEARĂ?", "card_old": "DIMINEAȚA PLATĂ, SEARA UMFLATĂ?"},
+ "hep_h2_luni":           {"parts": [{"src": "hep/hep_luni", "to": 7.72}, {"src": "hep/hep_lene", "from_exact": 8.865}]},
+ "hep_h3_sarbatori":      {"parts": [{"src": "hep/hep_sarbatori", "to": 8.59}, {"src": "hep/hep_lene", "from_exact": 8.865}]},
+ "hep_h4_ficat_nu_doare": {"parts": [{"src": "hep/hep_nu_doare", "to": 8.54}, {"src": "hep/hep_lene", "from_exact": 8.865}]},
+ "hep_h5_somn_pranz":     {"parts": [{"src": "hep/hep_lene"}], "card": "TE IA SOMNUL DUPĂ PRÂNZ?", "card_old": "OBOSIT ȘI DUPĂ CE AI DORMIT?"}
+}
