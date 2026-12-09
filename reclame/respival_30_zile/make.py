@@ -36,6 +36,24 @@ for i, g in enumerate(segs):
         s = (b - a) * w / tot; plan.append((x, s, n)); x += s
 files = []; capy = []
 FPS = 30
+_OCR = []; OC = json.load(open(f'build/ocr_{key}.json')) if os.path.exists(f'build/ocr_{key}.json') else {}
+def slice_text(L, off, span):
+    """OCR 5 frames inside the part of the shot actually used (source pixel coords), cached."""
+    ck = f'{L["id"]}|{off:.2f}|{span:.2f}'
+    if ck not in OC:
+        if not _OCR:
+            from rapidocr_onnxruntime import RapidOCR; _OCR.append(RapidOCR())
+        boxes = []
+        for u in (0.03, 0.25, 0.5, 0.75, 0.97):
+            jp = f'build/ocr_{key}.jpg'
+            run(f'ffmpeg -v error -y -ss {off + span * u:.3f} -i "{L["path"]}" -frames:v 1 {jp}')
+            r, _ = _OCR[0](jp)
+            for b, txt, scr in (r or []):
+                if float(scr) < 0.5: continue
+                xs = [q[0] for q in b]; ys = [q[1] for q in b]
+                boxes.append([min(xs), min(ys), max(xs), max(ys), txt])
+        OC[ck] = boxes; json.dump(OC, open(f'build/ocr_{key}.json', 'w'), ensure_ascii=False)
+    return OC[ck]
 for j, (x, s, n) in enumerate(plan):
     nf = round((x + s) * FPS) - round(x * FPS); s = nf / FPS
     nm, off = (n.split('@') + ['0'])[:2]; off = float(off); L = LIB[nm]; avail = L['d'] - off
@@ -46,12 +64,14 @@ for j, (x, s, n) in enumerate(plan):
     import difflib
     def label(b):  # our product's own label (on the box/bottle in hand): keep it visible
         t = re.sub(r'[^A-Z]', '', b[4].upper())
-        return ((b[3] - b[1]) < 28 and (b[2] - b[0]) < 75 and len(t) <= 9) or ((b[3] - b[1]) < 27 and len(t) <= 12 and any(difflib.SequenceMatcher(None, t, w).ratio() > 0.55 for w in ('RESPIVAL', 'NOVENSA', 'SPRAYORAL')))
-    bx = [b for b in L['text'] if not label(b)]
+        h, w = b[3] - b[1], b[2] - b[0]
+        return (h < 36 and w < 150) or (h < 40 and w < 200 and any(difflib.SequenceMatcher(None, t, x).ratio() > 0.55 for x in ('RESPIVAL', 'NOVENSA', 'SPRAYORAL')))
+    span = min(avail, s / sp)
+    bx = [b for b in L['text'] + slice_text(L, off, span) if not label(b)]
     # merge boxes into padded rects (frame coords)
     rects = []
     for x0, y0, x1, y1, _ in bx:
-        r = [max(0, int(x0 * sc) - 30), max(0, int(y0 * sc) - 24), min(1080, int(x1 * sc) + 30), min(1920, int(y1 * sc) + 24)]
+        r = [max(0, int(x0 * sc) - 46), max(0, int(y0 * sc) - 24), min(1080, int(x1 * sc) + 46), min(1920, int(y1 * sc) + 24)]
         for q in rects:
             if not (r[2] < q[0] or r[0] > q[2] or r[3] < q[1] - 40 or r[1] > q[3] + 40):
                 q[:] = [min(q[0], r[0]), min(q[1], r[1]), max(q[2], r[2]), max(q[3], r[3])]; break
