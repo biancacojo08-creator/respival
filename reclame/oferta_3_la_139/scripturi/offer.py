@@ -102,8 +102,9 @@ def price_line(im, y, e, cx=W / 2, size=40):
     if e <= 0: return
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); a = int(255 * e)
     f1 = F('Montserrat-900', size); f2 = F('Montserrat-600', size * .72)
-    t1 = 'DOAR 46 LEI / BUCATA'; t2 = 'în loc de 54–67 lei'
+    t1 = 'DOAR 46 LEI / BUCATĂ'; t2 = 'în loc de 54–67 lei'
     w = tl(d, t1, f1) + 30 + tl(d, t2, f2); x = cx - w / 2
+    if C.get('price_bg'): d.rounded_rectangle((x - 34, y - 14, x + w + 34, y + size + 20), (size + 34) / 2, fill=NAVY + (int(225 * e),))
     d.text((x, y), t1, font=f1, fill=WHITE + (a,)); x2 = x + tl(d, t1, f1) + 30
     d.text((x2, y + size * .2), t2, font=f2, fill=GREY + (a,))
     sx = x2 + tl(d, 'în loc de ', f2); ex = x2 + tl(d, t2, f2)
@@ -193,7 +194,7 @@ def scene_ugc(im, t):
     names = C['products']; xs = C.get('xs', [640, 800, 960]); base = C.get('base', 1150)
     for k in range(3):
         e = ease((t - .9 - k * .25) / .5)
-        if e > 0: put_prod(im, prod(names[k], C.get('ph', 250)), xs[k], base - (1 - e) * 60, a=e)
+        if e > 0: put_prod(im, prod(names[k], C.get('ph', 250), C.get('maxw')), xs[k], base - (1 - e) * 60, a=e)
     stamp(im, C.get('sx', 200), C.get('sy', 520), C.get('sr', 125), (t - 2.2) / .6, rot=-10)
     C['cta_t'] = 3.8
 
@@ -224,7 +225,7 @@ def frame(i):
     if C.get('price_y'): price_line(im, C['price_y'], ease((t - C.get('price_t', 3.0)) / .6), size=C.get('price_s', 40))
     if C.get('trust'): ctext(ImageDraw.Draw(im), C.get('trust_y', H - 150), '100% NATURAL  ·  FABRICAT ÎN ROMÂNIA', F('Montserrat-600', 24), GOLD + (int(255 * ease((t - C.get('cta_t', 4.6)) / .4)),), sp=3)
     cta(im, t)
-    ImageDraw.Draw(im).rectangle((0, H - 6, int(W * t / DUR), H), fill=GOLD + (200,))
+    if not os.environ.get('PREVIEW'): ImageDraw.Draw(im).rectangle((0, H - 6, int(W * t / DUR), H), fill=GOLD + (200,))
     return im.convert('RGB')
 
 if __name__ == '__main__':
