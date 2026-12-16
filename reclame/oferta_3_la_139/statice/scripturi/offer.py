@@ -169,26 +169,26 @@ def scene_gift(im, t):
     C['cta_t'] = 4.2
 
 def scene_calc(im, t):
-    d = ImageDraw.Draw(im)
+    d = ImageDraw.Draw(im); Y = C.get('cdy', 0)
     e1 = back((t - .3) / .5); e2 = ease((t - 1.3) / .4); e3 = back((t - 2.2) / .5); e4 = ease((t - 3.1) / .6)
     if e1 > 0:
-        f = F('Montserrat-900', 150 * max(e1, .01)); ctext(d, 250 - f.size * .1, '139 LEI', f, WHITE + (int(255 * min(1, e1)),))
-    if e2 > 0: ctext(d, 450, '÷  3  PRODUSE', F('Montserrat-800', 64), GOLD + (int(255 * e2),), sp=2)
+        f = F('Montserrat-900', 150 * max(e1, .01)); ctext(d, 250 + Y - f.size * .1, '139 LEI', f, WHITE + (int(255 * min(1, e1)),))
+    if e2 > 0: ctext(d, 450 + Y, '÷  3  PRODUSE', F('Montserrat-800', 64), GOLD + (int(255 * e2),), sp=2)
     if e3 > 0:
-        d.line([(240, 560), (840, 560)], fill=GOLD + (int(200 * min(1, e3)),), width=4)
-        f = F('Montserrat-900', 112 * max(e3, .01)); ctext(d, 585, '= 46 LEI', f, GOLD + (int(255 * min(1, e3)),))
-        ctext(d, 720, 'PE BUCATĂ', F('Montserrat-800', 44), WHITE + (int(255 * min(1, e3)),), sp=4)
+        d.line([(240, 560 + Y), (840, 560 + Y)], fill=GOLD + (int(200 * min(1, e3)),), width=4)
+        f = F('Montserrat-900', 112 * max(e3, .01)); ctext(d, 585 + Y, '= 46 LEI', f, GOLD + (int(255 * min(1, e3)),))
+        ctext(d, 720 + Y, 'PE BUCATĂ', F('Montserrat-800', 44), WHITE + (int(255 * min(1, e3)),), sp=4)
     if e4 > 0:
         f2 = F('Montserrat-600', 40); t2 = 'în loc de 54–67 lei'; w = tl(d, t2, f2); x = W / 2 - w / 2
-        d.text((x, 790), t2, font=f2, fill=GREY + (int(255 * e4),))
+        d.text((x, 790 + Y), t2, font=f2, fill=GREY + (int(255 * e4),))
         sx = x + tl(d, 'în loc de ', f2); k = ease((e4 - .4) / .6)
-        if k > 0: d.line([(sx - 4, 818), (sx - 4 + (x + w - sx + 8) * k, 808)], fill=(230, 70, 70, int(255 * e4)), width=4)
+        if k > 0: d.line([(sx - 4, 818 + Y), (sx - 4 + (x + w - sx + 8) * k, 808 + Y)], fill=(230, 70, 70, int(255 * e4)), width=4)
     names = C['products']
     for k in range(3):
         e = ease((t - 3.4 - k * .15) / .5)
-        if e > 0: put_prod(im, prod(names[k], 240), PED[k][0], PED[k][1] + (1 - e) * 300, a=e)
+        if e > 0: put_prod(im, prod(names[k], C.get('ph', 240)), PED[k][0], PED[k][1] + (1 - e) * 300, a=e)
     C['cta_t'] = 4.4
-    ship_pill(im, W / 2, 870, ease((t - 4.0) / .45), .9)
+    ship_pill(im, W / 2, 870 + Y, ease((t - 4.0) / .45), .9)
 
 def scene_ugc(im, t):
     names = C['products']; xs = C.get('xs', [640, 800, 960]); base = C.get('base', 1150)
