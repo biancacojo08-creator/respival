@@ -59,7 +59,7 @@ for j, (s, x, d) in enumerate(plan):
     elif mode == 1: z, xx, yy = "'1.14-0.10*on/%d'" % n, 'iw/2-(iw/zoom/2)', 'ih/2-(ih/zoom/2)'
     elif mode == 2: z, xx, yy = "'1.12'", "(iw-iw/zoom)*(0.15+0.7*on/%d)" % n, 'ih/2-(ih/zoom/2)'
     else: z, xx, yy = "'1.12'", 'iw/2-(iw/zoom/2)', "(ih-ih/zoom)*(0.75-0.5*on/%d)" % n
-    run(f'ffmpeg -nostdin -v error -y -loop 1 -i {src} -vf "scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,'
+    if not os.environ.get('REUSE'): run(f'ffmpeg -nostdin -v error -y -loop 1 -i {src} -vf "scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,'
         f'zoompan=z={z}:x={xx}:y={yy}:d={n}:s={W}x{H}:fps={FPS},format=yuv420p" -frames:v {n} -c:v libx264 -preset veryfast -crf 19 {out}')
     clips.append((out, L))
 # ---- xfade chain ----
@@ -68,7 +68,7 @@ for k in range(1, len(clips)):
     off += clips[k - 1][1] - XF
     fc.append(f'{prev}[{k}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{k}]'); prev = f'[x{k}]'
 open('build/xf.txt', 'w').write(';'.join(fc))
-run(f'ffmpeg -nostdin -v error -y {ins} -filter_complex_script build/xf.txt -map "{prev}" -c:v libx264 -preset veryfast -crf 19 build/video.mp4')
+if not os.environ.get('REUSE'): run(f'ffmpeg -nostdin -v error -y {ins} -filter_complex_script build/xf.txt -map "{prev}" -c:v libx264 -preset veryfast -crf 19 build/video.mp4')
 # ---- captions: 2 lines, top regular / bottom bold, centered (safe zone) ----
 A = ["[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\n"
      "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
@@ -87,7 +87,7 @@ for i, (txt, sc) in enumerate(SEGS):
     for c in chunks:
         dd = (b - a) * (len(' '.join(c)) + 3) / tot; h = (len(c) + 1) // 2
         l1, l2 = ' '.join(c[:h]).upper(), ' '.join(c[h:]).upper()
-        y = 1000
+        y = 1400
         if i == len(SEGS) - 1 and x > plan[-1][1] - 0.05: y = 1560  # over offer card -> lower
         A.append(f'Dialogue: 0,{ats(x)},{ats(x + dd)},C,,0,0,0,,{{\\pos(540,{y})\\fad(60,60)}}{l1}\\N{{\\fnMontserrat Black}}{l2}\n')
         SRT.append((x, x + dd, ' '.join(c))); x += dd
