@@ -8,11 +8,11 @@ PERSONA = "A real Romanian woman around fifty, warm, motherly and expressive, ta
 V = {}; VOICES = {}
 CTA = "3 LA 139 LEI · TRANSPORT GRATUIT"
 V['rsp_nod_mucus'] = dict(hook="NOD ÎN GÂT ȘI MUCUS\\NÎNTĂRIT ÎN PIEPT?", hook_t=4.5, cta=CTA, segs=[
- dict(t="Simți un nod în gât care nu trece, oricât ai înghiți? Și dimineața tușești, tușești… și nimic nu iese din piept?", shots=['C_av_nod_gat', 'R22_14', 'R22_00']),
+ dict(t="Simți un nod în gât care nu trece, oricât ai înghiți? Și dimineața tușești, tușești… și nimic nu iese din piept?", shots=['R22_14', 'R22_00', 'R22_02']),
  dict(t="Stai puțin. Nu ești singurul. Iarna, asta pățesc foarte mulți oameni. Și cei mai mulți fac exact ce nu trebuie.", shots=['R22_03', 'C_av_tuse']),
  dict(badge="DE CE?", t="Uite ce se întâmplă. Căile respiratorii sunt căptușite cu mii de perișori mici, care împing mucusul afară, ca o mătură.", shots=['R22_07', 'R08_13', 'R08_15']),
  dict(t="Dar aerul uscat de la calorifer, frigul și răcelile îi obosesc. Mucusul se îngroașă, se lipește, și stă acolo. Ca un clei.", shots=['R22_04', 'R22_12', 'R08_17']),
- dict(t="De aici vine senzația de nod în gât. Și tusea aia seacă, care te zgârie, dar nu scoate nimic.", shots=['R22_11', 'R08_25']),
+ dict(t="De aici vine senzația de nod în gât. Și tusea aia seacă, care te zgârie, dar nu scoate nimic.", shots=['C_av_nod_gat', 'R22_11']),
  dict(badge="GREȘEALA 1", t="Prima greșeală: îți dregi glasul toată ziua. Fiecare dres irită gâtul și mai tare.", shots=['R22_13', 'R22_01']),
  dict(badge="GREȘEALA 2", t="A doua greșeală: bei prea puțină apă. Mucusul gros are nevoie de apă ca să se înmoaie.", shots=['R16_20', 'R08_08']),
  dict(badge="CE AJUTĂ", t="Ce ajută cu adevărat? Apă călduță, toată ziua, nu doar o cană de ceai seara.", shots=['R08_22', 'R08_23']),

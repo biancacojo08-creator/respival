@@ -2,9 +2,9 @@
 
 | timp | cadru | voce |
 |---|---|---|
-| 0.0-4.3 | C_av_nod_gat | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
-| 4.3-6.4 | R22_14 | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
-| 6.4-8.5 | R22_00 | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
+| 0.0-3.5 | R22_14 | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
+| 3.5-6.9 | R22_00 | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
+| 6.9-8.5 | R22_02 | Simți un nod în gât care nu trece, oricât ai înghiți? Și dim |
 | 8.5-11.0 | R22_03 | Stai puțin. Nu ești singurul. Iarna, asta pățesc foarte mulț |
 | 11.0-16.7 | C_av_tuse | Stai puțin. Nu ești singurul. Iarna, asta pățesc foarte mulț |
 | 16.7-19.0 | R22_07 | Uite ce se întâmplă. Căile respiratorii sunt căptușite cu mi |
@@ -13,8 +13,8 @@
 | 24.7-29.4 | R22_04 | Dar aerul uscat de la calorifer, frigul și răcelile îi obose |
 | 29.4-31.7 | R22_12 | Dar aerul uscat de la calorifer, frigul și răcelile îi obose |
 | 31.7-35.1 | R08_17 | Dar aerul uscat de la calorifer, frigul și răcelile îi obose |
-| 35.1-36.5 | R22_11 | De aici vine senzația de nod în gât. Și tusea aia seacă, car |
-| 36.5-41.6 | R08_25 | De aici vine senzația de nod în gât. Și tusea aia seacă, car |
+| 35.1-40.4 | C_av_nod_gat | De aici vine senzația de nod în gât. Și tusea aia seacă, car |
+| 40.4-41.6 | R22_11 | De aici vine senzația de nod în gât. Și tusea aia seacă, car |
 | 41.6-44.2 | R22_13 | Prima greșeală: îți dregi glasul toată ziua. Fiecare dres ir |
 | 44.2-48.9 | R22_01 | Prima greșeală: îți dregi glasul toată ziua. Fiecare dres ir |
 | 48.9-49.9 | R16_20 | A doua greșeală: bei prea puțină apă. Mucusul gros are nevoi |
