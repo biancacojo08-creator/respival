@@ -1,0 +1,21 @@
+# UroNova Forte — reclamă-poveste ilustrată (stil benzi desenate), narator bărbat.
+SEGS = [
+ ("Șefa unei fabrici de confecții din Arad a cronometrat de câte ori merge o croitoreasă la toaletă. Peste o lună, tot ea a venit s-o roage să-i spună secretul.", ['u02','u01','u03']),
+ ("Maria cosea la mașină de douăzeci și doi de ani. Liniștită, harnică, niciodată o vorbă urâtă.", ['u04','u05']),
+ ("Dar de un an avea o problemă de care îi era rușine. Usturime la fiecare drum la baie. Și senzația că trebuie să meargă iar, după cinci minute.", ['u06','u07','u08']),
+ ("Luase antibiotice de trei ori într-un an. Trecea o săptămână, două, și infecția se întorcea.", ['u09','u10']),
+ ("Doamna Viorica, șefa de secție, a pus un caiet lângă ușa toaletei. Fiecare ieșire, trecută cu oră și minut.", ['u11','u12']),
+ ("„Iar tu, Maria? A cincea oară azi. Dacă vrei să stai la baie, stai acasă.” Toată hala a auzit.", ['u13','u14']),
+ ("Ca să nu mai fie strigată, Maria n-a mai băut apă toată ziua. Și se ținea ore întregi.", ['u15','u16']),
+ ("A doua zi, durerea a fost și mai rea.", ['u17']),
+ ("Doar tanti Floarea, care cosea lângă ea de treizeci de ani, a observat ce făcea.", ['u18','u19']),
+ ("„Fată, vezica e ca o fântână. Dacă n-o primenești, apa se strică. Iar tu ți-ai oprit fântâna.”", ['u20','u21']),
+ ("Maria a zâmbit amar. Trei doctori nu o vindecaseră, și acum s-o învețe o croitoreasă?", ['u22']),
+ ("Dar a doua zi, Floarea a venit cu o sticlă mare de apă, un borcan cu merișoare și un flacon alb. „Bei apă, nu te ții, și iei capsulele astea. Fără nicio rușine.”", ['u23','u24']),
+ ("Maria a ascultat. Bea apă, mergea la baie fără să se ascundă, iar caietul doamnei Viorica se umplea.", ['u25','u26']),
+ ("După o săptămână, usturimea a început să se stingă. După două, a dormit o noapte întreagă, fără să se trezească.", ['u27','u28']),
+ ("Iar într-o zi, caietul a rămas gol. Maria cosea cu zâmbetul pe buze, ca acum un an.", ['u29','u30']),
+ ("Atunci a venit doamna Viorica. Încet, lângă mașina ei, cu ochii în pământ. „Maria… am și eu aceeași problemă. Ce iei?”", ['u31','u32']),
+ ("Maria a scos din geantă flaconul alb. UroNova Forte. Extracte de merișor și plante care ajută la combaterea infecțiilor urinare și te scapă de grija toaletei, zi și noapte.", ['u33','u34']),
+ ("Acum îl găsești în oferta trei produse la o sută treizeci și nouă de lei, cu transport gratuit. Apasă pe Cumpără acum.", ['u35','offer']),
+]
