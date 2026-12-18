@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat Black,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,6,2,5,60,60,0,1
+Style: Hook,Montserrat Black,112,&H0000D7FF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,3,5,40,40,0,1
+Style: Hook2,Montserrat Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,6,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.90,Hook,,0,0,0,,{\pos(540,1395)\fscx115\fscy115\t(0,250,\fscx100\fscy100)}GLICEMIA MARE
+Dialogue: 1,0:00:00.00,0:00:02.90,Hook2,,0,0,0,,{\pos(540,1520)\fad(150,0)}DIMINEAȚA, PE NEMÂNCATE?
+Dialogue: 0,0:00:02.90,0:00:03.12,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}{\c&H00D7FF&}mare,{\c&HFFFFFF&} deși n-ai mâncat
+Dialogue: 0,0:00:03.12,0:00:04.15,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}nimic de aseară,
+Dialogue: 0,0:00:04.15,0:00:05.78,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}ascultă-mă {\c&H00D7FF&}30{\c&HFFFFFF&} de secunde.
+Dialogue: 0,0:00:05.78,0:00:06.62,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Nu e {\c&H00D7FF&}vina{\c&HFFFFFF&} ta.
+Dialogue: 0,0:00:06.62,0:00:07.43,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Între {\c&H00D7FF&}3{\c&HFFFFFF&} și 8
+Dialogue: 0,0:00:07.43,0:00:09.79,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}dimineața, {\c&H00D7FF&}ficatul{\c&HFFFFFF&} eliberează {\c&H00D7FF&}zahăr{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.79,0:00:10.39,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}în sânge,
+Dialogue: 0,0:00:10.39,0:00:11.54,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}iar corpul nu mai
+Dialogue: 0,0:00:11.54,0:00:12.55,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}face față ca la
+Dialogue: 0,0:00:12.55,0:00:13.22,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}{\c&H00D7FF&}30{\c&HFFFFFF&} de ani.
+Dialogue: 0,0:00:13.50,0:00:14.59,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Ce poți face?
+Dialogue: 0,0:00:14.59,0:00:15.68,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}{\c&H00D7FF&}Trei{\c&HFFFFFF&} lucruri.
+Dialogue: 0,0:00:15.88,0:00:17.05,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}O {\c&H00D7FF&}plimbare{\c&HFFFFFF&} de {\c&H00D7FF&}10{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.05,0:00:18.29,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}minute după cină,
+Dialogue: 0,0:00:18.29,0:00:19.83,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}mai puțină {\c&H00D7FF&}pâine{\c&HFFFFFF&} {\c&H00D7FF&}albă{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.83,0:00:21.88,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}seara și un sprijin {\c&H00D7FF&}natural.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.10,0:00:23.22,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Eu îl recomand pe
+Dialogue: 0,0:00:23.22,0:00:24.61,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}ăsta: {\c&H00D7FF&}Diabexum{\c&HFFFFFF&} {\c&H00D7FF&}Forte.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.61,0:00:26.72,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Ingrediente {\c&H00D7FF&}naturale{\c&HFFFFFF&} care susțin
+Dialogue: 0,0:00:26.72,0:00:28.04,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}echilibrul glicemic.
+Dialogue: 0,0:00:28.04,0:00:29.36,Cap,,0,0,0,,{\pos(540,1470)\fad(60,40)}Fabricat în {\c&H00D7FF&}România.{\c&HFFFFFF&}
