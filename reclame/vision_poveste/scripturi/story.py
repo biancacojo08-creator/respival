@@ -1,0 +1,21 @@
+# Vision Elite+ — reclamă-poveste ilustrată (stil benzi desenate), narator bărbat.
+SEGS = [
+ ("Șeful unei tipografii din Cluj i-a pus unui corector o lupă pe birou, în bătaie de joc. Peste o lună, tot el a venit să-l roage să-i spună secretul.", ['v02','v01','v03']),
+ ("Ion era corector la tipografie de treizeci de ani. Nicio greșeală nu-i scăpa.", ['v04','v05']),
+ ("Dar de la o vreme, literele începuseră să fugă. Seara îl usturau ochii, vedea ca prin ceață, și ținea foile tot mai departe de față.", ['v06','v07','v08']),
+ ("Își schimbase ochelarii de două ori într-un an. Ajutau o lună, două, apoi iar se încețoșa totul.", ['v09','v10']),
+ ("Și într-o zi, i-a scăpat o greșeală. Pe coperta unei cărți. Cinci mii de exemplare.", ['v11','v12']),
+ ("Domnul Sorin, șeful, a venit cu o lupă. „Poate cu asta, domnule Ion. Sau poate e timpul să ieși la pensie.” Toată tipografia a râs.", ['v13','v14']),
+ ("Ion n-a zis nimic. Seara a rămas până târziu, cu nasul în foi, sub lumina chioară a lămpii.", ['v15','v16']),
+ ("A doua zi, ochii îl dureau și mai tare.", ['v17']),
+ ("Doar nea Grigore, legătorul bătrân de la subsol, a observat cum își freca ochii.", ['v18','v19']),
+ ("„Măi Ioane, ochii sunt ca geamurile casei. Dacă nu le speli și nu le dai lumină, se fac ca de ceață. Iar tu nu le-ai dat nimic de ani de zile.”", ['v20','v21']),
+ ("Ion a zâmbit amar. Două perechi de ochelari noi nu-l ajutaseră, și acum să-l învețe un legător de cărți?", ['v22']),
+ ("Dar a doua zi, Grigore a venit cu un borcan de afine, o pungă de morcovi și un flacon alb. „Din oră în oră te uiți pe geam, departe. Mănânci astea. Și iei capsulele astea, în fiecare zi.”", ['v23','v24']),
+ ("Ion a ascultat. Lăsa foile din oră în oră și se uita pe geam spre dealuri, iar colegii râdeau de el.", ['v25','v26']),
+ ("După o săptămână, seara nu-l mai usturau ochii. După trei, literele mărunte parcă se limpeziseră.", ['v27','v28']),
+ ("Iar în luna aceea, nu i-a scăpat nicio greșeală. Ion citea șpalturile cu zâmbetul pe buze, ca pe vremuri.", ['v29','v30']),
+ ("Atunci a venit domnul Sorin. Încet, cu ochelarii în mână, frecându-și ochii. „Domnule Ion… și pe mine mă lasă ochii. Ce iei?”", ['v31','v32']),
+ ("Ion a scos din sertar flaconul alb. Vision Elite Plus. Afine, gălbenele și extracte naturale care susțin vederea clară și protejează ochii obosiți de ecrane și de ani.", ['v33','v34']),
+ ("Îl găsești acum pe site, cu plata la livrare. Apasă pe Cumpără acum.", ['v35','offer']),
+]
