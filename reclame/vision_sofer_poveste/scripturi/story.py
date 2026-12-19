@@ -1,0 +1,21 @@
+# Vision Elite+ — reclamă-poveste ilustrată, varianta thriller: șoferul de TIR de pe Valea Oltului.
+SEGS = [
+ ("Trei noaptea. Valea Oltului. Un TIR cu douăzeci de tone de marfă. Și un șofer care, pentru o secundă, n-a mai văzut nimic.", ['d02','d01','d03']),
+ ("Costel conducea de douăzeci și cinci de ani. Niciun accident, nicio zgârietură. Colegii îi ziceau Vulturul.", ['d04','d05']),
+ ("Dar în ultimul an, ceva se schimbase. Farurile din față îl orbeau. După două ore, ochii îl usturau ca de nisip. Și noaptea, liniile de pe asfalt parcă se topeau.", ['d06','d07','d08']),
+ ("N-a spus nimănui. Un șofer care recunoaște că nu mai vede bine noaptea… e un șofer fără curse.", ['d09']),
+ ("Doar Marius, puștiul de la dispecerat, a prins ceva. „Ce faci, Vulturule? Îți cumpărăm ochelari de bunic?” Toată baza a râs.", ['d10','d11']),
+ ("Până în noaptea aceea. Curba de la Câineni. Un camion din față, cu faza lungă, drept în ochii lui.", ['d12']),
+ ("Alb. Totul alb. Costel a tras de volan. Roțile au mușcat din marginea drumului. Dedesubt, Oltul.", ['d13','d03']),
+ ("A oprit în prima parcare. Cu mâinile tremurând pe volan. Și a stat acolo, nemișcat, până s-a luminat de ziuă.", ['d14','d15']),
+ ("În zori, nea Vasile, un fost șofer care acum ținea bufetul de lângă drum, a venit cu două cafele.", ['d16','d17']),
+ ("„Băiete, ochii sunt ca parbrizul. Dacă nu-l ștergi, într-o zi nu mai vezi drumul, oricât de bun șofer ai fi.”", ['d18']),
+ ("Apoi a pus pe masă un borcan cu afine, câțiva morcovi și un flacon alb. „Pauză la două ore și te uiți departe, nu în telefon. Mergi și la un control. Și iei astea, în fiecare zi.”", ['d19','d20']),
+ ("Costel a râs. Afine? Pentru un șofer de TIR?", ['d21']),
+ ("Dar n-a uitat curba de la Câineni. Așa că a ascultat. Pauze, privit departe, afine în cabină, și capsulele.", ['d22','d23']),
+ ("După două săptămâni, ochii nu-l mai usturau la capătul cursei. După o lună, farurile din față nu-l mai supărau ca înainte.", ['d24','d25']),
+ ("Iar luna aceea, Vulturul a făcut cele mai multe curse de noapte din firmă. Fără nicio emoție.", ['d26']),
+ ("Atunci a venit Marius. După zece ore în fața monitoarelor, cu ochii roșii. „Vulturule… eu seara nu mai văd nimic. Ce iei?”", ['d27','d28']),
+ ("Costel a scos din torpedou flaconul alb. Vision Elite Plus. Afine, gălbenele și extracte naturale care susțin vederea clară și protejează ochii obosiți de drum, de ecrane și de ani.", ['d29','d30']),
+ ("Îl găsești acum pe site, cu plata la livrare. Apasă pe Cumpără acum.", ['d31','offer']),
+]
