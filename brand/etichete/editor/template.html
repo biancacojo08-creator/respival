@@ -1,0 +1,204 @@
+<title>Etichete Novensa</title>
+<meta name="claude:search" content="Editor de etichete pentru suplimente alimentare Novensa: trei etichete de flacon de 16 × 6 cm (Nova Immunity 1000, Nova Relax&Calm, Vitalis D3+K2+A). Dai clic pe orice text de pe etichetă și îl modifici direct, schimbi culorile, adaugi sau ștergi rânduri din tabelul nutrițional, apoi salvezi. Arată ca o machetă de tipar pentru ambalaje.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1ec,#121613);--panel:light-dark(#ffffff,#1b211c);--ink:light-dark(#18201a,#e9efe9);--mute:light-dark(#5b675d,#9fb0a2);--line:light-dark(#d6ddd5,#2c362e);--brand:#2f7d32;--gold:#b8913a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line);padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--panel);z-index:6}
+.top h1{font:800 22px/1.1 Montserrat,Inter,sans-serif;margin:0;flex:1 1 220px}
+.top h1 small{display:block;font:400 13px Inter,sans-serif;color:var(--mute);margin-top:3px}
+button,.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,[contenteditable]:focus-visible{outline:2px solid #2a7be4;outline-offset:2px}
+.status{font-size:14px;color:var(--mute);min-width:9em}
+.status.dirty{color:#c2410c;font-weight:600}
+main{padding-block:20px 48px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+.hint{font-size:14px;color:var(--mute);margin:0 0 18px}
+.prod{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:22px}
+.prod h2{font:800 18px Montserrat,Inter,sans-serif;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.tools{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:12px}
+.tools label{display:flex;gap:6px;align-items:center}
+.tools input[type=color]{width:44px;height:36px;border:1px solid var(--line);border-radius:8px;padding:2px;background:none}
+.stage{overflow-x:auto;border-radius:6px;background:repeating-conic-gradient(light-dark(#e4e8e3,#202722) 0 25%,transparent 0 50%) 0 0/16px 16px;padding:10px}
+.fit{transform-origin:0 0}
+/* ---------- eticheta (mm, ca la tipar) ---------- */
+.lab{position:relative;width:164mm;height:64mm;background:#fff;color:#1d1d1f;font-family:Inter,sans-serif;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.lab *{min-width:auto}
+.wash{position:absolute;top:0;bottom:0;left:57mm;width:50mm}
+.edge{position:absolute;top:0;bottom:0;width:1.2mm}
+.band{position:absolute;left:0;right:0;bottom:0;height:7.2mm;background:linear-gradient(90deg,#9C7A2E,#D8B565 30%,#B8913A 55%,#E2C27A 80%,#9C7A2E)}
+.band .t{position:absolute;left:57mm;width:50mm;bottom:3.1mm;text-align:center;font:600 6.4pt Montserrat,sans-serif;letter-spacing:.32em;color:#fff}
+.pan{position:absolute;top:4.6mm;bottom:9mm}
+.front{left:57mm;width:50mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 3mm}
+.logo{height:5.2mm;width:19mm;margin-bottom:1.6mm;background:url(__LOGO__) center/contain no-repeat}
+.n1{font:800 9pt/1 Montserrat,sans-serif;letter-spacing:.18em}
+.n2{font:900 22pt/.95 Montserrat,sans-serif;margin-top:.6mm;white-space:nowrap}
+.big{font:900 30pt/1 Montserrat,sans-serif;margin-top:.4mm;white-space:nowrap}
+.sub{font:700 7.2pt/1.25 Inter,sans-serif;color:#333;margin-top:1.2mm}
+.pill{margin-top:1.8mm;color:#fff;font:800 6.6pt Montserrat,sans-serif;letter-spacing:.12em;padding:1mm 3.2mm;border-radius:10mm}
+.art{position:absolute;width:11mm;height:11mm;right:1mm;top:-1.5mm}
+.side{padding:0 3mm;font-size:5.2pt;line-height:1.28}
+.left{left:2mm;width:55mm}.right{left:107mm;width:55mm}
+.lab h4{font:800 6.2pt Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .8mm}
+.lab table{width:100%;border-collapse:collapse;margin-bottom:1.4mm;font-size:5.2pt}
+.lab th{font:700 5.2pt Inter,sans-serif;color:#fff;padding:.5mm .8mm;text-align:left}.lab th:not(:first-child){text-align:right}
+.lab td{padding:.45mm .8mm}.lab td:not(:first-child){text-align:right;white-space:nowrap}
+.note{font-size:4.8pt;color:#555;margin-bottom:1.2mm}
+.lab p{margin:0 0 .8mm}.lab b{font-weight:700}
+.claim{font:600 5.4pt/1.25 Inter,sans-serif;padding-left:1.4mm;margin-bottom:1.3mm}
+.ean{position:absolute;right:3mm;bottom:0;width:21mm;height:11mm;border:.25mm dashed #999;display:flex;align-items:center;justify-content:center;font:600 5pt Inter,sans-serif;color:#888;text-align:center;background:#fff}
+.legal{padding-right:23mm}
+.lab [contenteditable]{border-radius:1px;cursor:text}
+.lab [contenteditable]:hover{box-shadow:0 0 0 .3mm rgba(42,123,228,.55)}
+.lab [contenteditable]:focus{outline:.35mm solid #2a7be4;outline-offset:.2mm;background:rgba(42,123,228,.06)}
+.rowbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.rowbtns button{font-size:14px;min-height:40px}
+.warn{font-size:13px;color:#b45309;margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<div class="top">
+  <h1>Etichete Novensa<small>16 × 6 cm · dai clic pe orice text de pe etichetă și scrii</small></h1>
+  <span class="status" id="status">Totul e salvat</span>
+  <button id="zoom" type="button">Mărește</button>
+  <button id="undo" type="button" disabled>Anulează</button>
+  <button id="save" class="pri" type="button" disabled>Salvează</button>
+</div>
+<main>
+  <p class="hint">Linia albastră apare peste textul pe care îl poți modifica. Culorile le schimbi din pătrățelele de deasupra fiecărei etichete. După „Salvează”, îi spui lui Claude să refacă fișierele de tipar din versiunea ta.</p>
+  <div id="app"></div>
+</main>
+<script id="state" type="application/json">__STATE__</script>
+<script id="main">
+{
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let saved = JSON.parse($('#state').textContent);
+let S = structuredClone(saved);
+let dirty = false, zoom = false, art = null;
+const ART = {
+  rosehip: (c) => `<svg viewBox="0 0 100 100"><g fill="${esc(c.accent)}"><ellipse cx="38" cy="62" rx="15" ry="19" transform="rotate(-18 38 62)"/><ellipse cx="66" cy="58" rx="13" ry="17" transform="rotate(16 66 58)"/></g><g fill="#3E7D33"><path d="M38 42c-8-10-2-20 6-22-2 8 0 15-6 22z"/><path d="M66 40c4-11 14-13 20-10-7 4-11 9-20 10z"/><path d="M50 30c-14-6-22 2-24 8 8-3 15-3 24-8z"/></g></svg>`,
+  lavender: (c) => `<svg viewBox="0 0 100 100"><g stroke="#5E8C4A" stroke-width="2.4" fill="none"><path d="M40 95C40 60 36 40 30 18"/><path d="M52 95c0-35 4-55 12-75"/><path d="M46 95c0-30 0-50 0-70"/></g><g fill="${esc(c.main)}">${[18, 25, 32, 39, 46].map((y, i) => `<ellipse cx="${30 + i * 1.6}" cy="${y}" rx="3.4" ry="5"/><ellipse cx="46" cy="${y + 6}" rx="3.4" ry="5"/><ellipse cx="${64 - i * 2}" cy="${y + 2}" rx="3.4" ry="5"/>`).join('')}</g></svg>`,
+  sun: (c) => `<svg viewBox="0 0 100 100"><g stroke="${esc(c.main)}" stroke-width="5" stroke-linecap="round">${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<line x1="${50 + 30 * Math.cos(a)}" y1="${50 + 30 * Math.sin(a)}" x2="${50 + 42 * Math.cos(a)}" y2="${50 + 42 * Math.sin(a)}"/>`; }).join('')}</g><circle cx="50" cy="50" r="22" fill="${esc(c.main)}"/><circle cx="50" cy="50" r="15" fill="#FFD75A"/></svg>`,
+};
+const ed = (pi, k, cls = '', tag = 'span') => `<${tag} class="${cls}" contenteditable="plaintext-only" spellcheck="false" data-p="${pi}" data-k="${k}">${esc(get(S[pi], k))}</${tag}>`;
+function get(o, k) { return k.split('.').reduce((a, x) => a?.[x], o); }
+function set(o, k, v) { const ks = k.split('.'); const last = ks.pop(); ks.reduce((a, x) => a[x], o)[last] = v; }
+function label(p, pi) {
+  const c = p.c;
+  const n2pt = (p.n2 || '').length > 8 ? 17 : 22;
+  return `<div class="lab">
+  <div class="wash" style="background:radial-gradient(120% 80% at 50% 35%,#fff 0%,${esc(c.soft)} 75%)"></div>
+  <div class="edge" style="left:57mm;background:${esc(c.main)}"></div><div class="edge" style="left:105.8mm;background:${esc(c.main)}"></div>
+  <div class="pan side left">
+    <h4 style="color:${esc(c.deep)}">${ed(pi, 'tTitle')}</h4>
+    <table><tr style="background:${esc(c.deep)}"><th>Per doza zilnică (${ed(pi, 'dose')})</th><th>Cantitate</th><th>%VNR*</th></tr>
+    ${p.rows.map((r, ri) => `<tr style="background:${ri % 2 ? esc(c.soft) : '#fff'};border-bottom:.15mm solid ${esc(c.main)}55">${[0, 1, 2].map((j) => `<td>${ed(pi, `rows.${ri}.${j}`)}</td>`).join('')}</tr>`).join('')}</table>
+    <div class="note">${ed(pi, 'note')}</div>
+    <p><b>Ingrediente:</b> ${ed(pi, 'ingredients')}</p>
+    <p><b>Mod de administrare:</b> ${ed(pi, 'use')}</p>
+  </div>
+  <div class="pan front">
+    <div class="art">${(ART[p.art] || ART.sun)(c)}</div>
+    <div class="logo" role="img" aria-label="Novensa"></div>
+    ${p.n1 ? `<div class="n1" style="color:${esc(c.deep)}">${ed(pi, 'n1')}</div>` : ''}
+    <div class="n2" style="color:${esc(c.deep)};font-size:${p.n1 ? n2pt : 20}pt${p.n1 ? '' : ';margin-top:2.5mm'}">${ed(pi, 'n2')}</div>
+    ${p.big !== '' ? `<div class="big" style="color:${esc(c.main)};font-size:${(p.big || '').length > 4 ? 18 : 30}pt">${ed(pi, 'big')}</div>` : ''}
+    <div class="sub">${ed(pi, 'sub')}</div>
+    <div class="pill" style="background:${esc(c.deep)}">${ed(pi, 'pill')}</div>
+  </div>
+  <div class="pan side right">
+    <div class="claim" style="color:${esc(c.deep)};border-left:.6mm solid ${esc(c.main)}">${ed(pi, 'claim')}</div>
+    <p><b>Atenționări:</b> ${ed(pi, 'warn')}</p>
+    <div class="legal"><p><b>Păstrare:</b> ${ed(pi, 'store')}</p>
+    <p><b>Producător/Distribuitor:</b> ${ed(pi, 'producer')}<br>${ed(pi, 'notif')}</p>
+    <p>${ed(pi, 'lot')}</p></div>
+    <div class="ean">${ed(pi, 'ean')}</div>
+  </div>
+  <div class="band"><div class="t">${ed(pi, 'band')}</div></div>
+</div>`;
+}
+function card(p, pi) {
+  return `<section class="prod" data-pi="${pi}">
+  <h2>${esc([p.n1, p.n2, p.big].filter(Boolean).join(' '))}</h2>
+  <div class="tools">
+    <label>Culoare principală <input type="color" id="c-main-${pi}" data-c="main" value="${esc(p.c.main)}"></label>
+    <label>Culoare închisă <input type="color" id="c-deep-${pi}" data-c="deep" value="${esc(p.c.deep)}"></label>
+    <label>Fundal față <input type="color" id="c-soft-${pi}" data-c="soft" value="${esc(p.c.soft)}"></label>
+  </div>
+  <div class="stage"><div class="fit">${label(p, pi)}</div></div>
+  <div class="rowbtns"><button type="button" data-act="add">+ Rând în tabel</button><button type="button" data-act="del" ${p.rows.length < 2 ? 'disabled' : ''}>− Ultimul rând</button></div>
+  <div class="warn" data-ov hidden>Textul din dreapta nu mai încape. Scurtează-l puțin.</div>
+</section>`;
+}
+function render() { $('#app').innerHTML = S.map(card).join(''); fit(); }
+function fit() {
+  document.querySelectorAll('.stage').forEach((st) => {
+    const f = st.firstElementChild, lab = f.firstElementChild;
+    const w = lab.offsetWidth, h = lab.offsetHeight;
+    const avail = st.clientWidth - 20;
+    const k = zoom ? Math.max(2, avail / w) : Math.min(2.2, avail / w);
+    f.style.transform = `scale(${k})`; f.style.width = w * k + 'px'; f.style.height = h * k + 'px';
+  });
+  checkOverflow();
+}
+function checkOverflow() {
+  document.querySelectorAll('.prod').forEach((sec) => {
+    const bad = [...sec.querySelectorAll('.pan')].some((e) => e.scrollHeight - e.clientHeight > 1);
+    sec.querySelector('[data-ov]').hidden = !bad;
+  });
+}
+function mark(d) {
+  dirty = d;
+  const st = $('#status');
+  st.textContent = d ? 'Modificări nesalvate' : 'Totul e salvat';
+  st.className = 'status' + (d ? ' dirty' : '');
+  $('#undo').disabled = !d;
+  $('#save').disabled = !d || !art;
+}
+document.addEventListener('input', (e) => {
+  const t = e.target;
+  if (t.dataset.k) { set(S[+t.dataset.p], t.dataset.k, t.textContent); mark(true); checkOverflow(); }
+});
+document.addEventListener('change', (e) => {
+  const t = e.target;
+  if (t.dataset.c) { const pi = +t.closest('.prod').dataset.pi; S[pi].c[t.dataset.c] = t.value; mark(true); render(); }
+});
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const pi = +b.closest('.prod').dataset.pi;
+  if (b.dataset.act === 'add') S[pi].rows.push(['Ingredient nou', '0 mg', '**']);
+  else if (S[pi].rows.length > 1) S[pi].rows.pop();
+  mark(true); render();
+});
+$('#undo').onclick = () => { S = structuredClone(saved); mark(false); render(); };
+$('#zoom').onclick = () => { zoom = !zoom; $('#zoom').textContent = zoom ? 'Micșorează' : 'Mărește'; fit(); };
+$('#save').onclick = async () => {
+  if (!art) return;
+  $('#save').disabled = true; $('#status').textContent = 'Se salvează…';
+  const head = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + window.__reset + '</style></head><body>';
+  const doc = head + window.__pre + JSON.stringify(S).replace(/</g, '\\u003c') + '</' + 'script>\n<script id="main">' + $('#main').textContent + '</' + 'script></body></html>';
+  try { await art.publish(doc); saved = structuredClone(S); mark(false); }
+  catch (err) { $('#status').textContent = err?.code === 'conflict' ? 'Altcineva a salvat între timp; pagina se reîncarcă.' : 'Nu s-a putut salva (' + (err?.code || 'eroare') + ')'; $('#save').disabled = false; }
+};
+// sursa fixă a paginii (tot ce e înaintea datelor), ca salvarea să rescrie doar datele
+window.__reset = 'html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}';
+window.__pre = [...document.head.children, ...document.body.children].length ? (() => {
+  const parts = [];
+  parts.push('<title>' + esc(document.title) + '</title>');
+  document.querySelectorAll('meta[name^="claude:"]').forEach((m) => parts.push(m.outerHTML));
+  document.querySelectorAll('link[rel="preconnect"],link[href*="fonts.googleapis"]').forEach((l) => parts.push(l.outerHTML));
+  parts.push('<style>' + document.querySelector('style').textContent + '</style>');
+  parts.push(__STATIC__);
+  parts.push('<script id="state" type="application/json">');
+  return parts.join('\n');
+})() : '';
+new ResizeObserver(fit).observe(document.body);
+render(); mark(false);
+claude?.use?.('artifact').then((a) => { art = a; if (!a) { $('#save').title = 'Salvarea nu e disponibilă în această vizualizare'; } mark(dirty); }).catch(() => {});
+}
+</script>
