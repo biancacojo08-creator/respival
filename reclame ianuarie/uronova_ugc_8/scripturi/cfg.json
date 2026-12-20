@@ -1,0 +1,410 @@
+{
+ "u1_usturime": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "ua_talk1",
+   "ua_talk2",
+   "ua_prod",
+   "ua_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u2_antibiotic": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "fm_talk1",
+   "fm_talk2",
+   "fm_prod",
+   "fm_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u3_noaptea": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "uc_talk1",
+   "uc_talk2",
+   "uc_prod",
+   "uc_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u4_scapari": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "fa_talk1",
+   "fa_talk2",
+   "fa_prod",
+   "fa_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u5_frig_stres": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "ue_talk1",
+   "ue_talk2",
+   "ue_prod",
+   "ue_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u6_mama": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "fo_talk1",
+   "fo_talk2",
+   "fo_prod",
+   "fo_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u7_menopauza": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "ug_talk1",
+   "ug_talk2",
+   "ug_prod",
+   "ug_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ },
+ "u8_piscina": {
+  "kw": [
+   "USTUR",
+   "VEZIC",
+   "BACTERII",
+   "INFECȚI",
+   "TOALET",
+   "BAIE",
+   "ANTIBIOTIC",
+   "STRUGURII",
+   "URSULUI",
+   "URONOVA",
+   "FORTE",
+   "NATURAL",
+   "ROMÂNIA",
+   "NOAPTE",
+   "SCĂPĂRI",
+   "ARSUR",
+   "FRIG",
+   "PISCIN",
+   "MENOPAUZ",
+   "RINICHI",
+   "URINAR"
+  ],
+  "cut": "../xmas/cut2/UroNova_Forte.png",
+  "glow": [
+   255,
+   140,
+   170
+  ],
+  "acc": [
+   255,
+   170,
+   195
+  ],
+  "title": "URONOVA FORTE",
+  "sub": "Strugurii-ursului • 100% natural",
+  "lines": [
+   "Pentru căi urinare sănătoase",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [
+   "uh_talk1",
+   "uh_talk2",
+   "uh_prod",
+   "uh_prod_smile"
+  ],
+  "cta_bg": "k_bladder_calm"
+ }
+}
