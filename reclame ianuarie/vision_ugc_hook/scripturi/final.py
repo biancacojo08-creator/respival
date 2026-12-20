@@ -26,7 +26,8 @@ CARD = 2.8; END = HEND + AEND + CARD
 f = HEND / dur(HOOK)
 run(f'ffmpeg -nostdin -v error -y -i {HOOK} -filter_complex "[0:v]setpts={f:.4f}*PTS,fps=30,scale=1080:1920,setsar=1,split[a][b];[b]crop=1080:200:0:1400,boxblur=30:3[bl];[a][bl]overlay=0:1400,format=yuv420p" -an -t {HEND:.3f} -c:v libx264 -preset veryfast -crf 18 build/hook.mp4')
 # avatar lipsync scaled
-run(f'ffmpeg -nostdin -v error -y -i build/lipsync.mp4 -vf "scale=1080:1920,setsar=1,fps=30,format=yuv420p" -an -t {AEND:.3f} -c:v libx264 -preset veryfast -crf 18 build/av.mp4')
+a5s, a5e = av['shots'][4][1], av['shots'][4][2]
+run(f'ffmpeg -nostdin -v error -y -i build/lipsync.mp4 -i build/s4.mp4 -filter_complex "[0:v]scale=1080:1920,setsar=1,fps=30[m];[1:v]setpts=PTS+{a5s:.3f}/TB[o];[m][o]overlay=0:0:enable=\'between(t,{a5s:.3f},{a5e:.3f})\',format=yuv420p" -an -t {AEND:.3f} -c:v libx264 -preset veryfast -crf 18 build/av.mp4')
 # offer card
 bg = Image.open('img/a7.jpg').convert('RGB').resize((W, H)).filter(ImageFilter.GaussianBlur(16))
 im = Image.blend(bg, Image.new('RGB', (W, H), (8, 20, 40)), 0.6).convert('RGBA'); d = ImageDraw.Draw(im)
