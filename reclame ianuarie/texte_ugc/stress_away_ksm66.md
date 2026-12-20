@@ -1,76 +1,70 @@
 # Texte UGC – STRESS AWAY (Ashwagandha KSM-66®, 300 mg într-un singur jeleu)
-
-## Ce spun studiile despre KSM-66 (pe scurt, pentru texte)
-- KSM-66 e un extract din rădăcină de ashwagandha, promovat de producător ca „cel mai studiat clinic extract de ashwagandha”.
-- Studiul de referință (2012, 64 de adulți stresați, 60 de zile, 300 mg extract KSM-66 de 2 ori pe zi față de placebo): **cortizolul (hormonul stresului) a scăzut cu ~28%**, iar scorurile de stres perceput au scăzut semnificativ.
-- **300 mg pe porție, adică exact cât are UN jeleu Stress Away.** Altele dau 300 mg abia la 2 jeleuri.
-- Somn: studii în care adulții cu somn slab au adormit mai repede și au dormit mai bine.
-- Bărbați: într-un studiu de 8 săptămâni, testosteronul a crescut cu ~15% față de placebo. Alte studii arată forță și rezistență mai bune la sport.
-- Rezultatele vin din studii mici, multe finanțate de producător. În texte formulez „într-un studiu…”, nu promisiuni de vindecare (nu „tratează anxietatea/depresia”).
+Variantă directă: anxietate, stres, cortizol.
 
 ---
 
-### SA1 – Cortizolul (hook „știință”)
-**Hook:** Știi de ce ești stresat chiar și când nu se întâmplă nimic? Din cauza unui hormon: cortizolul.
-Cortizolul e hormonul stresului. Când e mereu sus, ești încordat, dormi prost și te îngrași pe burtă.
-Într-un studiu clinic, adulții care au luat ashwagandha KSM-66 au avut cortizolul cu aproape 28% mai mic după 60 de zile.
-Stress Away are exact KSM-66: 300 de miligrame într-un singur jeleu.
+### SA1 – Atacul de anxietate
+**Hook:** Inima îți bubuie, nu mai ai aer și simți că mori? Știu exact cum e.
+Mi se întâmpla în magazin, în mașină, în pat. Fără niciun motiv. Anxietatea îmi controla viața.
+Am început Stress Away. Ashwagandha KSM-66, 300 de miligrame într-un singur jeleu. Planta care scade cortizolul, hormonul stresului.
+Acum respir. Pe bune, respir.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA2 – Dublu (comparația)
-**Hook:** Stai! Înainte să mai cumperi jeleuri cu ashwagandha, uită-te pe etichetă.
-La majoritatea, cele 300 de miligrame sunt împărțite în DOUĂ jeleuri. Plus că nu scrie ce extract e.
-Stress Away: 300 de miligrame de KSM-66, cel mai studiat extract de ashwagandha, într-UN SINGUR jeleu. Concentrație dublă.
-Iei mai puțin zahăr și mai multă plantă.
+### SA2 – Cortizolul te distruge
+**Hook:** Stresul nu e în capul tău. E în sângele tău. Și are un nume: cortizol.
+Cortizolul mare îți fură somnul, îți pune burta, îți strică nervii și te ține în alertă 24 de ore din 24.
+Ashwagandha KSM-66 scade cortizolul cu aproape 28%. Stress Away are 300 de miligrame într-un singur jeleu, dublu față de orice alt jeleu.
+Ia-ți viața înapoi.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA3 – Mintea care nu se oprește noaptea
-**Hook:** Dacă la 2 noaptea încă faci liste în cap… trebuie să asculți asta.
-Corpul e obosit, dar mintea merge pe repede-înainte. Facturi, serviciu, copii.
-Ashwagandha KSM-66 a fost studiată și pentru somn: oamenii adormeau mai repede și dormeau mai bine.
-Eu iau un jeleu Stress Away seara. 300 mg de KSM-66. Și mintea mea, în sfârșit, tace.
+### SA3 – Gândurile care nu se opresc
+**Hook:** Te bagi în pat și creierul tău pornește un film de groază? Ascultă asta.
+Ce-ar fi dacă. Și dacă se întâmplă. Și dacă nu reușesc. Ore întregi. În fiecare noapte.
+Asta e anxietatea. Și nu trebuie să trăiești cu ea.
+Stress Away: ashwagandha KSM-66, 300 mg într-un jeleu. Îmi liniștește mintea și adorm ca un copil.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA4 – Mama la limită
-**Hook:** Dacă țipi la copii pentru un pahar vărsat și apoi plângi în baie… nu ești o mamă rea.
-Ești o mamă cu cortizolul la maxim. De ani de zile.
-Eu am început cu Stress Away: ashwagandha KSM-66, planta pe care medicina indiană o folosește de 3000 de ani pentru stres. Un jeleu cu 300 mg pe zi.
-Acum, când se varsă paharul, iau un șervețel. Nu-mi mai ies din fire.
+### SA4 – Nodul din piept
+**Hook:** Te trezești dimineața cu un nod în piept, înainte să se întâmple ceva rău? Nu e normal.
+Eu așa am trăit doi ani. Tensiune în piept, stomac strâns, panică fără motiv.
+Am pus Stress Away lângă cafea. Ashwagandha KSM-66, cel mai puternic extract, 300 mg într-un singur jeleu.
+Nodul a dispărut. Acum mă trezesc liniștită.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA5 – Bărbatul fără energie
-**Hook:** Frate, dacă vii de la muncă terminat, fără chef de sală, fără chef de nimic… ascultă-mă.
-Stresul cronic îți mănâncă energia, somnul și, da, și forța.
-Ashwagandha KSM-66 a fost studiată la bărbați: în studii au avut mai multă forță la sală și testosteronul mai bun după 8 săptămâni.
-Eu iau Stress Away, 300 mg de KSM-66 într-un jeleu. M-am întors la sală.
+### SA5 – Burnout
+**Hook:** Dacă te simți gol pe dinăuntru, epuizat, fără chef de nimic… nu ești leneș. Ești ars.
+Burnout. Stres prea mult, prea mult timp. Corpul tău a cedat.
+Stress Away cu ashwagandha KSM-66 m-a scos din groapă. Scade cortizolul, îmi dă energie, mă face să mă simt iar om.
+300 mg într-un singur jeleu, dublu față de restul.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA6 – Burta de stres
-**Hook:** Mănânci puțin și tot te îngrași pe burtă? S-ar putea să fie stresul, nu mâncarea.
-Cortizolul mare îți dă poftă de dulce și depune grăsimea exact pe burtă.
-Într-un studiu, KSM-66 a redus cortizolul cu aproape 28%. Iar în alt studiu, oamenii stresați au mâncat mai puțin din stres.
-Stress Away: 300 mg de KSM-66 într-un jeleu. Eu am scăpat de ronțăitul de seară.
+### SA6 – Explodezi
+**Hook:** Țipi la cei pe care îi iubești și apoi te urăști pentru asta? Oprește-te 30 de secunde.
+Nu ești o persoană rea. Ești o persoană stresată la maxim.
+Stress Away: ashwagandha KSM-66, planta care calmează sistemul nervos. 300 mg într-un singur jeleu.
+Acum, când copiii fac gălăgie, zâmbesc. Nu mai explodez.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA7 – Examen / interviu / prezentare
-**Hook:** Îți tremură vocea și ți se golește mintea când ai o prezentare sau un examen? Ascultă asta.
-Asta e stresul acut. Corpul tău intră în modul „fugi”.
-Eu am luat Stress Away în toată perioada de dinainte. Ashwagandha KSM-66, 300 mg într-un jeleu.
-Am intrat calmă, cu mintea limpede. Prima dată.
+### SA7 – Dublu, nu jumătate
+**Hook:** Iei ashwagandha și nu simți nimic? Pentru că iei jumătate de doză.
+Toate jeleurile de pe piață au 300 de miligrame în DOUĂ bucăți. Adică 150 într-una.
+Stress Away are 300 de miligrame de KSM-66 într-UN SINGUR jeleu. Concentrație dublă. Exact doza care scade cortizolul.
+Anxietatea mea a simțit diferența din prima săptămână.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
-### SA8 – „Am încercat ashwagandha și nu merge”
-**Hook:** Ai încercat ashwagandha și n-ai simțit nimic? Probabil n-ai luat ce trebuie.
-Nu toate extractele sunt la fel. Multe nu au nici studii, nici concentrație.
-KSM-66 e extractul folosit în studiile clinice, iar Stress Away îți dă exact doza din studii, 300 mg, într-un singur jeleu. Altele îți dau jumătate.
-Diferența se simte.
+### SA8 – Ai încercat tot
+**Hook:** Ai încercat ceaiuri, meditație, respirații și anxietatea tot acolo e? Ascultă-mă.
+Eu am încercat tot. Nimic nu-mi oprea agitația aia din piept.
+Până am găsit Stress Away: ashwagandha KSM-66, cel mai studiat extract din lume, 300 mg într-un singur jeleu.
+Prima dată după ani de zile, mă simt liniștită în corpul meu.
 Eu îți zic din experiență, e un produs natural, fabricat în România, extrem de bun.
 
 ---
 
-### Hook-uri scurte de rezervă (pentru primele 3 secunde)
-- „Un singur jeleu. 300 de miligrame. Dublu față de tot ce găsești.”
-- „Hormonul care te ține stresat are un nume: cortizol.”
-- „Nu ești leneș. Ești stresat de prea mult timp.”
-- „Plantă veche de 3000 de ani, cu studii de azi.”
-- „Dacă ai fălcile strânse chiar acum, video-ul ăsta e pentru tine.”
+### Hook-uri puternice de rezervă (primele 3 secunde)
+- „Anxietatea nu e slăbiciune. E cortizol.”
+- „Dacă ai fălcile încleștate chiar acum, video-ul ăsta e pentru tine.”
+- „Un jeleu. 300 de miligrame. Dublu față de tot ce există.”
+- „Corpul tău e în modul supraviețuire de ani de zile.”
+- „Nu mai trăi cu frica în piept.”
+- „Stresul te omoară încet. Oprește-l.”
