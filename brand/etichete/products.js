@@ -1,0 +1,53 @@
+// Datele etichetelor. VALORILE MARCATE „DE VERIFICAT” TREBUIE CONFIRMATE CU PRODUCĂTORUL ÎNAINTE DE TIPAR.
+module.exports = [
+  {
+    id: 'NOVA-IMMUNITY-1000',
+    name: ['NOVA', 'IMMUNITY'], big: '1000',
+    sub: 'Vitamina C 1000 mg<br>cu Măceș & Acerola',
+    claim: 'Contribuie la funcționarea normală a sistemului imunitar',
+    c: { main: '#E8731A', deep: '#B4470F', soft: '#FFF1E4', accent: '#D7263D' },
+    art: 'rosehip',
+    dose: '2 capsule',
+    rows: [ // [nutrient, cantitate / doza zilnică, %VNR]
+      ['Vitamina C (acid L-ascorbic)', '1000 mg', '1250%'],
+      ['Extract de măceș (Rosa canina)', '100 mg', '**'],
+      ['Extract de acerola (Malpighia glabra)', '100 mg', '**'],
+    ],
+    ingredients: 'acid L-ascorbic, extract din fructe de măceș (Rosa canina), extract din fructe de acerola (Malpighia glabra), capsulă vegetală (hidroxipropilmetilceluloză), antiaglomerant: stearat de magneziu.',
+    use: 'Adulți: 2 capsule pe zi, cu un pahar cu apă, de preferință în timpul mesei.',
+    extraWarn: '',
+  },
+  {
+    id: 'NOVA-RELAX-CALM',
+    name: ['NOVA', 'RELAX&CALM'], big: '',
+    sub: 'Magneziu & Vitamina B6',
+    claim: 'Magneziul și vitamina B6 contribuie la funcționarea normală a sistemului nervos și la reducerea oboselii',
+    c: { main: '#7A5BB0', deep: '#4A2F86', soft: '#F1ECFA', accent: '#3FA7A0' },
+    art: 'lavender',
+    dose: '2 capsule',
+    rows: [
+      ['Magneziu (din bisglicinat de magneziu)', '150 mg', '40%'],
+      ['Vitamina B6 (clorhidrat de piridoxină)', '1,4 mg', '100%'],
+    ],
+    ingredients: 'bisglicinat de magneziu, capsulă vegetală (hidroxipropilmetilceluloză), clorhidrat de piridoxină (vitamina B6), antiaglomerant: stearat de magneziu.',
+    use: 'Adulți: 2 capsule pe zi, cu un pahar cu apă, de preferință seara.',
+    extraWarn: '',
+  },
+  {
+    id: 'VITALIS-D3-K2-A',
+    name: ['VITALIS'], big: 'D3+K2+A',
+    sub: 'Vitamina D3 2000 UI • K2 MK-7 • Vitamina A',
+    claim: 'Vitaminele D și K contribuie la menținerea sănătății oaselor',
+    c: { main: '#E9A80B', deep: '#0F6A6A', soft: '#FFF7DD', accent: '#F06A3A' },
+    art: 'sun',
+    dose: '1 capsulă',
+    rows: [
+      ['Vitamina D3 (colecalciferol)', '50 µg (2000 UI)', '1000%'],
+      ['Vitamina K2 (menachinonă MK-7)', '100 µg', '133%'],
+      ['Vitamina A (acetat de retinil)', '400 µg', '50%'],
+    ],
+    ingredients: 'ulei de măsline extravirgin, capsulă (gelatină, umectant: glicerol), colecalciferol (vitamina D3), menachinonă (vitamina K2 MK-7), acetat de retinil (vitamina A).',
+    use: 'Adulți: 1 capsulă pe zi, în timpul mesei.',
+    extraWarn: 'În caz de tratament anticoagulant sau sarcină, consultați medicul.',
+  },
+];
