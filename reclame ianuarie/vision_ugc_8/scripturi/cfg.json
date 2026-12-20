@@ -1,0 +1,370 @@
+{
+ "v1_usturime": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v2_nisip": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v3_mancarime": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v4_bunica": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v5_faruri": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v6_ceata": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v7_ochi_rosii": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ },
+ "v8_brat_intins": {
+  "kw": [
+   "OCHI",
+   "OCHII",
+   "VEDER",
+   "USTUR",
+   "MÂNC",
+   "NISIP",
+   "ROȘ",
+   "VITAMINA",
+   "BETA",
+   "VISION",
+   "ELITE",
+   "NATURAL",
+   "ROMÂNIA",
+   "LUMIN",
+   "FARUR",
+   "CEAȚĂ",
+   "LITERE",
+   "ECRAN",
+   "UMED",
+   "LIMPEDE",
+   "CLAR"
+  ],
+  "cut": "../xmas/cut2/Vision_Elite.png",
+  "glow": [
+   120,
+   190,
+   255
+  ],
+  "acc": [
+   150,
+   210,
+   255
+  ],
+  "title": "VISION ELITE+",
+  "sub": "Beta-caroten • vitamina A pentru ochi",
+  "lines": [
+   "Pentru vedere clară și ochi odihniți",
+   "Fabricat în România • Plătești la livrare"
+  ],
+  "disc": "Supliment alimentar. Nu înlocuiește o dietă variată și echilibrată.",
+  "cap_y": 1300,
+  "talk": [],
+  "cta_bg": "k_eye_clear"
+ }
+}
