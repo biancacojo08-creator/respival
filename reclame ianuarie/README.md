@@ -15,3 +15,5 @@
 Fiecare folder are și subtitrări .srt, cadrele și scripturile de montaj.
 
 Alte fișiere: `texte_ugc/` (texte UGC pe produse), `de_retestat_fb.md` (ce merită retestat pe FB Ads).
+
+| colon_ceai_ugc | 5 video-uri UGC pachet Nova Digest Fiber + Ceai pentru ficat (după sărbători), lip-sync Pruna, 1:00–1:25 + texte.md |
