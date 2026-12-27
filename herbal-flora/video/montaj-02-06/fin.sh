@@ -1,0 +1,2 @@
+k=$1; n=$2; ls p${k}_*.mp4 | sed "s/.*/file '&'/" > l$k.txt; O=/home/user/respival/herbal-flora/video/$n.mp4
+ffmpeg -v error -y -f concat -safe 0 -i l$k.txt -i mix$k.wav -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 22 -maxrate 7M -bufsize 14M -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -af "volume=-1dB,alimiter=limit=0.8:level=false" -ar 48000 -c:a aac -b:a 192k -movflags +faststart $O
