@@ -14,7 +14,7 @@ Toate merg pe formatul modelului 3, cel cu scheletul. Preț: 130 lei tăiat, 54,
 
 ## 1. „Patru ore”
 
-Asta se întâmplă în tine când te ții de pipi patru ore. Ora unu. Îți bei cafeaua, intri în ședință. Jos, la intrare, s-a strecurat o bacterie. Una singură. Ora doi. Primul semnal. Strângi din picioare și zici: lasă, mai pot. Și poți. Doar că bacteria se poate împărți în două cam la jumătate de oră. Dintr-una, două. Din două, patru. Ora trei. Vezica e plină, tu zâmbești la telefon. Iar apa care trebuia să le scoată afară stă pe loc. Ora patru. Sunt peste două sute. Și au cârlige cu care se prind de perete. Abia acum ajungi la baie. Ies câteva picături. Și arde. Iar tu ce faci? Bei mai puțină apă, ca să nu te mai usture. Adică închizi exact robinetul care le spăla. Deci îți dau o provocare. Treizeci de zile. Mergi când simți, nu când poți. Bei apă toată ziua. Și iei UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, plantă folosită tradițional pentru căile urinare. Dacă apar febră, sânge sau dureri de spate, mergi direct la medic. UroNova e acum cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Și du-te la baie. Acum.
+Asta se întâmplă în tine când te ții de pipi patru ore. Ora unu. Îți bei cafeaua, intri în ședință. Jos, la intrare, s-a strecurat o bacterie. Una singură. Ora două. Primul semnal. Strângi din picioare și zici: lasă, mai pot. Și poți. Doar că bacteria se poate împărți în două cam la jumătate de oră. Dintr-una, două. Din două, patru. Ora trei. Vezica e plină, tu zâmbești la telefon. Iar apa care trebuia să le scoată afară stă pe loc. Ora patru. Sunt peste două sute. Și au cârlige cu care se prind de perete. Abia acum ajungi la baie. Ies câteva picături. Și arde. Iar tu ce faci? Bei mai puțină apă, ca să nu te mai usture. Adică închizi exact robinetul care le spăla. Deci îți dau o provocare. Treizeci de zile. Mergi când simți, nu când poți. Bei apă toată ziua. Și iei UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, plantă folosită tradițional pentru căile urinare. Dacă apar febră, sânge sau dureri de spate, mergi direct la medic. UroNova e acum cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Și du-te la baie. Acum.
 
 **Cadrele, în ordine:**
 
@@ -131,3 +131,18 @@ Soțul tău are cam douăzeci de centimetri. Tu ai patru. Și de-aia tu faci inf
 11. flacon UroNova și planta
 12. schelet la medic, cu termometru
 13. preț, livrare, buton
+
+## Scene gata făcute, din GitHub
+
+| Ce se vede | Fișier | Secunda |
+|---|---|---|
+| vezica furioasă, cu ceas | `nov21/uro2_noaptea.mp4` | 11-17 |
+| vezica la ușă | `nov21/uro5_pe_fuga.mp4` | 11-17 |
+| vezica fericită, cu flori | `nov21/uro1_iar_usturime.mp4` | 24-27 |
+| vezica în flăcări, dansând | `uronova_ugc_8/u1_usturime.mp4` | 2, 30 |
+| bacterii pe perete | `reclame/uronova/uro_usturime.mp4` | 62, 75 |
+| bacterii care urcă pe uretră | `reclame/uronova/uro_usturime.mp4` | 54 |
+| vezica se umple | `reclame/uronova/uro_usturime.mp4` | 71 |
+| calendar cu zile încercuite | `reclame/uronova/uro_usturime.mp4` | 83 |
+| femeie la medic | `reclame/uronova/uro_usturime.mp4` | 112, 129 |
+| ședință, mașină, cumpărături | `nov21/uro5_pe_fuga.mp4` | 0-9 |
