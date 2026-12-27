@@ -1,16 +1,16 @@
-# UroNova Forte: 6 texte video (circa 80-90 s)
+# UroNova Forte: 7 texte video (circa 80-90 s)
 
 Preț: 130 lei tăiat, 54,99 lei, plata la livrare, novensa-romania.ro.
 
 ## Formatele
 
 - **Cu medicul desenat jos în stânga (modelul 3):** textele 1 și 5. Schelet Pixar, bandă colorată cu majuscule, cadre de circa 3 s, X roșu pe ce e greșit. La produs și preț, medicul iese din cadru. Pe primul cadru scrie mic „personaj animat”.
-- **UGC, femeie care vorbește la cameră:** textele 2, 3, 4 și 6. Lipsync, scene și animații între replici, subtitrare albă mică și titluri mari, flaconul în mână. Titlul nu acoperă fața.
+- **UGC, femeie care vorbește la cameră:** textele 2, 3, 4, 6 și 7. Lipsync, scene și animații între replici, subtitrare albă mică și titluri mari, flaconul în mână. Titlul nu acoperă fața.
 - **30 de zile:** la textele 1, 2 și 4, un calendar bifează zilele 1, 7, 15, 30. Se bifează obiceiurile, nu vindecarea.
 
 ## 1. „Patru ore”
 
-Te ustură când faci pipi? Uite ce se întâmplă în tine când te ții patru ore. Ora unu. Îți bei cafeaua, intri în ședință. Jos, la intrare, s-a strecurat o bacterie. Una singură. Ora două. Primul semnal. Strângi din picioare și zici: lasă, mai pot. Și poți. Doar că bacteria se poate împărți în două cam la jumătate de oră. Dintr-una, două. Din două, patru. Ora trei. Vezica e plină, tu zâmbești la telefon. Iar apa care trebuia să le scoată afară stă pe loc. Ora patru. Sunt peste două sute. Și au cârlige cu care se prind de perete. Abia acum ajungi la baie. Ies câteva picături. Și arde. Iar tu ce faci? Bei mai puțină apă, ca să nu te mai usture. Adică închizi exact robinetul care le spăla. Deci îți dau o provocare. Treizeci de zile. Mergi când simți, nu când poți. Bei apă toată ziua. Și iei UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, plantă folosită tradițional pentru căile urinare. Dacă apar febră, sânge sau dureri de spate, mergi direct la medic. UroNova e acum cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Și du-te la baie. Acum.
+Te ustură când faci pipi? Arde de-ți vine să urli? Uite ce ți-ai făcut singură, în patru ore. Ora unu. Îți bei cafeaua, intri în ședință. Jos, la intrare, s-a strecurat o bacterie. Una singură. Ora două. Primul semnal. Strângi din picioare și zici: lasă, mai pot. Și poți. Doar că bacteria se poate împărți în două cam la jumătate de oră. Dintr-una, două. Din două, patru. Ora trei. Vezica e plină, tu zâmbești la telefon. Iar apa care trebuia să le scoată afară stă pe loc. Ora patru. Sunt peste două sute. Și au cârlige cu care se prind de perete. Abia acum ajungi la baie. Ies câteva picături. Și arde. Iar tu ce faci? Bei mai puțină apă, ca să nu te mai usture. Adică închizi exact robinetul care le spăla. Deci îți dau o provocare. Treizeci de zile. Mergi când simți, nu când poți. Bei apă toată ziua. Și iei UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, plantă folosită tradițional pentru căile urinare. Dacă apar febră, sânge sau dureri de spate, mergi direct la medic. UroNova e acum cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Și du-te la baie. Acum.
 
 **Format:** medicul desenat și scheletul, ca modelul 3
 
@@ -32,7 +32,7 @@ Te ustură când faci pipi? Uite ce se întâmplă în tine când te ții patru 
 
 ## 2. „Chiriașa”
 
-Infecțiile urinare se întorc mereu, oricât te tratezi? Dă-mi un minut. Dacă te arde de parcă ai face pipi cu cioburi. Dacă ieși din baie și peste cinci minute îți vine iar. Dacă ai luat tratament, ți-a trecut, și după o lună ai luat-o de la capăt. E pentru tine. Uite, vezica e ca un apartament cu pereți netezi. Tot ce intră ar trebui să iasă cu apa. Dar bacteria asta are niște cârlige mici. Se prinde de perete și nu mai pleacă. Medicii îi spun cistită recurentă. Eu îi spun chiriașa care nu se mută. De-aia te ustură: peretele e iritat. De-aia îți vine des: peretele iritat trimite semnal și când vezica e goală. De-aia revine: unele rămân ascunse și așteaptă. Și acum, partea pe care nu o discută nimeni. Când nu te mai doare, te oprești. Lași tratamentul la jumătate, uiți de apă, te ții iar. Și chiriașa își despachetează valiza. Deci tratamentul de la medic îl duci până la capăt. Apoi, treizeci de zile, fă curat în casă: apă, baie la timp și UroNova Forte, de la Novensa. Are strugurii-ursului și susține sănătatea tractului urinar și confortul zilnic. Cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci. Plătești la livrare. Apasă pe link și ai grijă de casa ta.
+Infecțiile urinare se întorc mereu, oricât te tratezi? Te-ai săturat? Și eu m-aș sătura. Dacă te arde de parcă ai face pipi cu cioburi. Dacă ieși din baie și peste cinci minute îți vine iar. Dacă ai luat tratament, ți-a trecut, și după o lună ai luat-o de la capăt. E pentru tine. Uite, vezica e ca un apartament cu pereți netezi. Tot ce intră ar trebui să iasă cu apa. Dar bacteria asta are niște cârlige mici. Se prinde de perete și nu mai pleacă. Medicii îi spun cistită recurentă. Eu îi spun chiriașa care nu se mută. De-aia te ustură: peretele e iritat. De-aia îți vine des: peretele iritat trimite semnal și când vezica e goală. De-aia revine: unele rămân ascunse și așteaptă. Și acum, partea pe care nu o discută nimeni. Când nu te mai doare, te oprești. Lași tratamentul la jumătate, uiți de apă, te ții iar. Și chiriașa își despachetează valiza. Deci tratamentul de la medic îl duci până la capăt. Apoi, treizeci de zile, fă curat în casă: apă, baie la timp și UroNova Forte, de la Novensa. Are strugurii-ursului și susține sănătatea tractului urinar și confortul zilnic. Cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci. Plătești la livrare. Apasă pe link și ai grijă de casa ta.
 
 **Format:** UGC, ca modelul 1 (reflux): trei scene scurte cu „dacă”, apoi femeia în halat, pe canapea, seara
 
@@ -53,13 +53,13 @@ Infecțiile urinare se întorc mereu, oricât te tratezi? Dă-mi un minut. Dacă
 
 ## 3. „Paznicii”
 
-Infecții dese la menopauză? Nu pentru că nu te speli. Și nu pentru că „așa e la vârsta asta”. Uite ce se întâmplă. La intrare ai niște paznici. Sunt bacterii bune, care țin zona acidă. Cât ai estrogen, paznicii sunt mulți și nu trece nimeni. După menopauză, estrogenul scade. Și paznicii pleacă acasă, unul câte unul. Poarta rămâne deschisă. De-aia faci acum ce nu făceai la treizeci de ani. De-aia te ustură din senin. De-aia ai mereu în geantă pastile, șervețele și o hartă cu toate toaletele din oraș. Și acum, partea pe care nu o discută nimeni. Multe femei tac. Le e rușine să-i spună medicului. Iar medicul are soluții, dar trebuie să știe. Așa că fă trei lucruri. Unu: spune-i medicului, fără rușine. Doi: apă și baie la timp, chiar și când ești în vizită. Trei: susține-ți căile urinare. UroNova Forte, de la Novensa, are strugurii-ursului, plantă folosită tradițional exact pentru zona asta. Dacă iei alte medicamente, întreabă întâi medicul. Costă cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci, și plătești la livrare. Apasă pe link. Harta cu toalete o poți lăsa acasă.
+„Infecțiile urinare îmi făceau viața un chin.” Câte femei trecute de cincizeci de ani zic asta? Și câte aud înapoi: „așa e la vârsta ta”? Prostii. Uite ce se întâmplă. La intrare ai niște paznici. Sunt bacterii bune, care țin zona acidă. Cât ai estrogen, paznicii sunt mulți și nu trece nimeni. După menopauză, estrogenul scade. Și paznicii pleacă acasă, unul câte unul. Poarta rămâne deschisă. De-aia faci acum ce nu făceai la treizeci de ani. De-aia te ustură din senin. De-aia ai mereu în geantă pastile, șervețele și o hartă cu toate toaletele din oraș. Și acum, partea pe care nu o discută nimeni. Multe femei tac. Le e rușine să-i spună medicului. Iar medicul are soluții, dar trebuie să știe. Așa că fă trei lucruri. Unu: spune-i medicului, fără rușine. Doi: apă și baie la timp, chiar și când ești în vizită. Trei: susține-ți căile urinare. UroNova Forte, de la Novensa, are strugurii-ursului, plantă folosită tradițional exact pentru zona asta. Dacă iei alte medicamente, întreabă întâi medicul. Costă cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci, și plătești la livrare. Apasă pe link. Harta cu toalete o poți lăsa acasă.
 
 **Format:** UGC, ca modelul 2 (prostată): doamna de 60+ în bucătărie, cadre mai lungi, treceri line, cifre uriașe
 
 **Cadrele, în ordine:**
 
-1. doamna la masă, titlu „DUPĂ MENOPAUZĂ”
+1. doamna la masă, titlu „VIAȚA UN CHIN”
 2. paznici aurii la poartă
 3. graficul cu estrogenul care scade
 4. paznicii pleacă pe rând
@@ -73,13 +73,13 @@ Infecții dese la menopauză? Nu pentru că nu te speli. Și nu pentru că „a�
 
 ## 4. „Trei greșeli”
 
-Iar iei antibioticul rămas în sertar? Oprește-te! E una din trei greșeli pe care le faci când te ustură. Prima. Bei mai puțină apă, ca să mergi mai rar. Pare logic. Dar urina se concentrează și ustură și mai tare. Iar bacteriile rămân înăuntru, la căldură. Corect e invers: bei, ca să speli. A doua. Te speli de cinci ori pe zi, cu gel parfumat. Problema e însă în vezică, nu pe piele. Cu gelul nu ajungi acolo. Doar iriți și ce era sănătos. O dată pe zi, blând, ajunge. Și a treia, cea mai periculoasă. Deschizi sertarul și iei antibioticul rămas de data trecută. Două pastile, până trece. Poate nici nu e cel potrivit. Bacteriile slabe mor, cele puternice rămân. Și data viitoare nu le mai sperie. Antibioticul îl dă medicul, după analiză. Punct. Acasă, fă altceva treizeci de zile. Apă. Baie la timp. Și UroNova Forte, de la Novensa, cu strugurii-ursului, care susține sănătatea tractului urinar. Nu e antibiotic și nu îi ține locul. Acum costă cincizeci și patru de lei și nouăzeci și nouă de bani, în loc de o sută treizeci. Plătești la livrare. Apasă pe link. Și golește sertarul ăla.
+Infecția revine după antibiotic? Poate chiar tu o chemi înapoi. Cu trei greșeli. Prima. Bei mai puțină apă, ca să mergi mai rar. Pare logic. Dar urina se concentrează și ustură și mai tare. Iar bacteriile rămân înăuntru, la căldură. Corect e invers: bei, ca să speli. A doua. Te speli de cinci ori pe zi, cu gel parfumat. Problema e însă în vezică, nu pe piele. Cu gelul nu ajungi acolo. Doar iriți și ce era sănătos. O dată pe zi, blând, ajunge. Și a treia, cea mai periculoasă. Deschizi sertarul și iei antibioticul rămas de data trecută. Două pastile, până trece. Poate nici nu e cel potrivit. Bacteriile slabe mor, cele puternice rămân. Și data viitoare nu le mai sperie. Antibioticul îl dă medicul, după analiză. Punct. Acasă, fă altceva treizeci de zile. Apă. Baie la timp. Și UroNova Forte, de la Novensa, cu strugurii-ursului, care susține sănătatea tractului urinar. Nu e antibiotic și nu îi ține locul. Acum costă cincizeci și patru de lei și nouăzeci și nouă de bani, în loc de o sută treizeci. Plătești la livrare. Apasă pe link. Și golește sertarul ăla.
 
 **Format:** UGC, ca modelul 4 (balonare): femeia de la birou, prim-plan, zoom brusc între propoziții, liste mari
 
 **Cadrele, în ordine:**
 
-1. femeia la cameră, titlu „IAR ANTIBIOTIC DIN SERTAR?”
+1. femeia la cameră, titlu „REVINE DUPĂ ANTIBIOTIC?”
 2. 1: pahar împins, alb-negru, X roșu
 3. vezica se umple
 4. 2: geluri parfumate, alb-negru, X roșu
@@ -93,7 +93,7 @@ Iar iei antibioticul rămas în sertar? Oprește-te! E una din trei greșeli pe 
 
 ## 5. „Hamacul”
 
-Scăpări când tușești, râzi sau strănuți? Dacă vezica ta ar putea vorbi, uite ce ți-ar zice. „Nu-s eu de vină. M-ai lăsat fără hamac.” Vezica stă pe niște mușchi, ca într-un hamac. Cât e bine întins, râzi cât vrei. După nașteri și după menopauză, hamacul se lasă. Strănuți, totul apasă pe ea, și scapă. De-aia ai mereu o pereche de rezervă în geantă. De-aia încrucișezi picioarele înainte să strănuți. De-aia zici „nu mă face să râd” și chiar vorbești serios. Și acum, partea pe care nu o discută nimeni. Tu, ca să nu scapi, bei mai puțină apă. Iar urina concentrată o irită. Și o vezică iritată te grăbește și mai tare. Așa că fă trei lucruri. Unu, întinde hamacul: strângi mușchii de jos cinci secunde, de zece ori, în fiecare zi. Doi, bei apă. Trei, ai grijă de căile urinare cu UroNova Forte, de la Novensa. Are strugurii-ursului, plantă folosită tradițional. Merge alături de exerciții, nu în locul lor. Și spune-i medicului, că sunt soluții. UroNova e cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci. Plătești la livrare. Apasă pe link. Și data viitoare, râzi.
+Scăpări când tușești, râzi sau strănuți? Nu e amuzant. Și nu e „ceva normal”. Dacă vezica ta ar putea vorbi, uite ce ți-ar zice. „Nu-s eu de vină. M-ai lăsat fără hamac.” Vezica stă pe niște mușchi, ca într-un hamac. Cât e bine întins, râzi cât vrei. După nașteri și după menopauză, hamacul se lasă. Strănuți, totul apasă pe ea, și scapă. De-aia ai mereu o pereche de rezervă în geantă. De-aia încrucișezi picioarele înainte să strănuți. De-aia zici „nu mă face să râd” și chiar vorbești serios. Și acum, partea pe care nu o discută nimeni. Tu, ca să nu scapi, bei mai puțină apă. Iar urina concentrată o irită. Și o vezică iritată te grăbește și mai tare. Așa că fă trei lucruri. Unu, întinde hamacul: strângi mușchii de jos cinci secunde, de zece ori, în fiecare zi. Doi, bei apă. Trei, ai grijă de căile urinare cu UroNova Forte, de la Novensa. Are strugurii-ursului, plantă folosită tradițional. Merge alături de exerciții, nu în locul lor. Și spune-i medicului, că sunt soluții. UroNova e cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci. Plătești la livrare. Apasă pe link. Și data viitoare, râzi.
 
 **Format:** medicul desenat și scheletul, ca modelul 3
 
@@ -116,7 +116,7 @@ Scăpări când tușești, râzi sau strănuți? Dacă vezica ta ar putea vorbi,
 
 ## 6. „Patru centimetri”
 
-Usturimea revine în fiecare sezon rece? Nu e doar de la frig. Soțul tău stă pe aceeași bancă rece și n-are nimic. El are cam douăzeci de centimetri. Tu ai patru. Vorbesc de uretră. Tubul prin care iese urina. La bărbat, e un drum lung. Până să ajungă bacteria sus, e deja spălată. La tine, sunt patru centimetri. Cât o jumătate de deget. A intrat, a ajuns. Deci nu ești murdară. Nu ești sensibilă. Nu ți se pare. Ai drumul mai scurt. Cam una din două femei trece prin asta măcar o dată în viață. De-aia te apucă după o noapte cu el. De-aia te apucă iarna, când bei mai puțin și te ții mai mult. De-aia contează enorm ce faci în următoarele minute. Mergi la baie imediat după contact. Bei un pahar mare cu apă. Te ștergi din față în spate, mereu. Pare banal, dar așa speli drumul înainte să ajungă ele sus. Iar pentru fiecare zi, ai UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, folosit tradițional pentru căile urinare. Susține sănătatea tractului urinar. Dacă ustură deja de o zi, două, sau ai febră, mergi la medic. Prețul e cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Drumul e scurt, ai tu grijă de el.
+Usturimea revine în fiecare sezon rece? Nu mai da vina doar pe frig. Soțul tău stă pe aceeași bancă rece și n-are nimic. El are cam douăzeci de centimetri. Tu ai patru. Vorbesc de uretră. Tubul prin care iese urina. La bărbat, e un drum lung. Până să ajungă bacteria sus, e deja spălată. La tine, sunt patru centimetri. Cât o jumătate de deget. A intrat, a ajuns. Deci nu ești murdară. Nu ești sensibilă. Nu ți se pare. Ai drumul mai scurt. Cam una din două femei trece prin asta măcar o dată în viață. De-aia te apucă după o noapte cu el. De-aia te apucă iarna, când bei mai puțin și te ții mai mult. De-aia contează enorm ce faci în următoarele minute. Mergi la baie imediat după contact. Bei un pahar mare cu apă. Te ștergi din față în spate, mereu. Pare banal, dar așa speli drumul înainte să ajungă ele sus. Iar pentru fiecare zi, ai UroNova Forte, de la Novensa. Capsule cu strugurii-ursului, folosit tradițional pentru căile urinare. Susține sănătatea tractului urinar. Dacă ustură deja de o zi, două, sau ai febră, mergi la medic. Prețul e cincizeci și patru de lei și nouăzeci și nouă de bani, de la o sută treizeci. Plătești la livrare. Apasă pe link. Drumul e scurt, ai tu grijă de el.
 
 **Format:** UGC, selfie acasă (modelele 1 și 4): femeia cu păr creț, ton amuzat, titluri uriașe
 
@@ -134,6 +134,27 @@ Usturimea revine în fiecare sezon rece? Nu e doar de la frig. Soțul tău stă 
 10. flacon în mână, planta
 11. la medic
 12. preț, livrare, buton
+
+## 7. „Soneria”
+
+Te trezești noaptea să mergi la baie? O dată, de două, de trei ori? Și dimineața ești praf, dar zici că ai dormit? N-ai dormit. Ai făcut naveta. Uite, vezica are o sonerie. Ar trebui să sune când e plină. Dar când e iritată, sună de nebună. Sună la jumătate. Sună la un sfert. Te ridici, mergi pe întuneric, te lovești de comodă, și ies trei picături. De-aia te întorci în pat și peste o oră sună iar. De-aia a doua zi urli la toți din casă. Nu ești nervoasă. Ești nedormită. Și acum, partea pe care nu o discută nimeni. Noi îi dăm soneriei baterii noi, în fiecare seară. Ceai la zece. Cafea la cinci. Și toată apa pe care n-ai băut-o ziua, o bei seara. Așa că fă trei lucruri. Unu: apa o bei ziua, nu la culcare. Doi: fără cafea după prânz. Trei: ai grijă zilnic de căile urinare, cu UroNova Forte, de la Novensa. Are strugurii-ursului, plantă folosită tradițional, și susține confortul urinar de zi cu zi. Dacă te trezești așa de săptămâni întregi, fă o analiză. Poate fi și zahărul. Costă cincizeci și patru de lei și nouăzeci și nouă de bani, redus de la o sută treizeci. Plătești la livrare. Apasă pe link. Și oprește naveta.
+
+**Format:** UGC, ca modelul 1: femeia roșcată din bucătărie, cadre de noapte în albastru
+
+**Cadrele, în ordine:**
+
+1. ceas 03:12, femeie pe marginea patului, titlu „IAR LA BAIE?”
+2. femeia la cameră, obosită
+3. vezica furioasă, cu ceasul în mână
+4. hol întunecat, lovitura de comodă
+5. înapoi în pat, ceasul 04:20
+6. dimineața, la birou, cu ochii închiși
+7. lumina scade, zoom pe față
+8. ceai la zece, cafea la cinci: alb-negru, X roșu
+9. 1 și 2: apă ziua, fără cafea după prânz
+10. 3: flacon în mână, planta
+11. la medic, cu analiza
+12. preț, livrare, buton; doarme liniștită
 
 ## Scene gata făcute, din GitHub
 
