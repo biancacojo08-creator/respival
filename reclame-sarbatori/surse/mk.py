@@ -36,7 +36,7 @@ def go(n):
     c=C[n];im=cv2.imread(f'sc_{n}.png')
     if c['top']:
         t=int(c['top']*K);r=cv2.GaussianBlur(im[t:t+10].mean(0,keepdims=True).astype(np.float32),(0,0),110)
-n0=np.random.normal(0,1.2,(t+75,im.shape[1],1));f=np.clip((np.arange(t+75)-t)/75,0,1);f=(f*f*(3-2*f))[:,None,None];im[:t+75]=np.clip((r+n0)*(1-f)+im[:t+75]*f,0,255)
+        n0=np.random.normal(0,1.2,(t+75,im.shape[1],1));f=np.clip((np.arange(t+75)-t)/75,0,1);f=(f*f*(3-2*f))[:,None,None];im[:t+75]=np.clip((r+n0)*(1-f)+im[:t+75]*f,0,255)
     s=W/928*c['z'];M=np.float32([[s,0,W/2-464*s],[0,s,H-1152*s+c['dy']*H]])
     o=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REPLICATE)
     top=int(max(0,M[1,2]))
