@@ -1,0 +1,3 @@
+# g.sh dir ext nume id ...
+B=https://images.segmind.com/generations/288ae3cf-f8ab-4923-a426-f05ea3f3d3f2; d=$1; e=$2; shift 2; o=jpg; [ $e = mp4 ] && o=mp4
+while [ $# -gt 0 ]; do (for k in $(seq 60); do curl -sf -o $d/$1.$o $B/$2.$e && exit; sleep 3; done; echo LIPSA $1) & shift 2; done; wait
