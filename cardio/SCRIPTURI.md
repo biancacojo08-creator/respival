@@ -36,26 +36,26 @@ Cardio Balance. Usturoi, păducel și vâsc. Pentru inimă și circulație. Nu, 
 Eu trăiesc din nepăsarea ta. Dacă începi să ai grijă, mie mi se termină liniștea.
 Nu apăsa pe link. Te rog. Nu-l comanda.
 
-## 5. Trei noaptea (textul clientului, adaptat; doctorul mic; de aprobat)
+## 5. Trei noaptea (textul clientului, formula schimbată; doctorul mic; de aprobat)
 Dacă te-ai trezit măcar o dată la trei noaptea leoarcă de transpirație și cu inima bătând ca un ciocan în piept, știi exact frica aia.
 Stai pe marginea patului în întuneric, respiri greu și-ți simți pulsul direct în gât și în urechi. Te cuprinde o neliniște din aia rece și primul gând e: oare acum mi se întâmplă ceva rău?
-Mulți trăiesc așa aproape noapte de noapte. Li-e groază să mai adoarmă. Inima și vasele de sânge transmit semnale clare că sunt suprasolicitate.
-Dacă te apasă în piept, suni la 112. Dacă se tot repetă, mergi întâi la un control.
-Apoi ai grijă de ele zi de zi. Cardio Balance are usturoi, păducel și vâsc. Păducelul domolește bătăile alea haotice, date de agitație. Vâscul și usturoiul relaxează vasele de sânge, ca să nu mai simți presiunea cum îți urcă la cap.
-Nu vă mai chinuiți crezând că așa e bătrânețea. Apasă pe link și comandă-l.
+Așa trăiesc mulți, aproape noapte de noapte. Li-e groază să mai adoarmă. Până când înțeleg că inima și vasele de sânge transmit semnale clare că sunt suprasolicitate.
+Dacă se repetă, fă-ți și un control la inimă.
+Și începe cu Cardio Balance. Păducelul e planta inimii agitate: domolește bătăile alea haotice. Lângă el, vâscul și usturoiul relaxează vasele de sânge, ca să nu mai simți presiunea cum îți urcă la cap.
+Vrei să dormi iar nopțile legate? Fără să te trezești speriat, ud leoarcă și cu frica-n oase? Nu vă mai chinuiți crezând că așa e bătrânețea. Apasă pe link și comandă-l.
 
-## 6. Menghina după cap (textul clientului, adaptat; doctorul mic; de aprobat)
+## 6. Menghina după cap (textul clientului, formula schimbată; doctorul mic; de aprobat)
 Când simți că te strânge o menghină după cap și ceafa îți arde ca de plumb, corpul tău trage un semnal de alarmă uriaș.
-Tu nu-l bagi în seamă. Zici că-i de la vreme, că ai stat în curent sau că te-ai enervat. Dar poate fi presiunea sângelui, care forțează în vase rigide.
-Măsoară-ți tensiunea chiar azi. Iar dacă apare și tremurul ăla ciudat în piept, cu transpirații reci pe spate, nu mai e de glumit. Suni la 112.
-Nu poți trăi cu spaima că în orice moment poate ceda ceva. Pentru grija de zi cu zi există ceva curat, din plante: Cardio Balance.
-Usturoiul ajută la reglarea tensiunii și a circulației. Vâscul redă elasticitatea arterelor, așa că sângele curge lin, nu cu smucituri. Păducelul calmează ritmul cardiac și topește starea aia de agitație interioară.
-Apasă pe link și comandă-l. Nu aștepta următorul semnal.
+Tu nu bagi de seamă. Zici că-i de la vreme, că ai stat în curent sau că te-ai enervat. Dar când apare și tremurul ăla ciudat în piept, cu transpirații reci pe spate, nu mai e de glumit. Poate fi presiunea sângelui, care forțează în vase rigide.
+Dacă se repetă, fă-ți și un control la inimă.
+Nu poți trăi cu spaima că în orice moment poate ceda ceva. Caută ceva curat, din plante: Cardio Balance.
+Formula e concentrată. Începe cu usturoiul, care ajută tensiunea și circulația. Vâscul are grijă de elasticitatea arterelor, ca sângele să curgă lin, nu cu smucituri. Iar păducelul calmează ritmul inimii și topește starea aia de agitație interioară.
+Vrei să dormi iar nopțile legate? Apasă pe link și comandă-l.
 
-## 7. Seara pe pernă (textul clientului, adaptat; doctorul mic; de aprobat)
+## 7. Seara pe pernă (textul clientului, formula schimbată; doctorul mic; de aprobat)
 Cel mai greu e seara. În momentul în care pui capul pe pernă, începe coșmarul.
 În loc să adormi, auzi cum îți bate inima în urechi. Zvâc, zvâc, zvâc. Încep transpirațiile, o căldură ciudată după ceafă și o stare de neliniște inexplicabilă, de parcă urmează să se întâmple o nenorocire. Te foiești de pe o parte pe alta până la ziuă.
 Îți zici că nu se mai poate. Copiii au nevoie de tine întreg, nu speriat și bolnav.
-Mergi întâi la un control, să știi ce ai. Dacă te apasă în piept, suni la 112.
-Iar zi de zi ai Cardio Balance. Are trei extracte esențiale. Păducel, care oferă confort inimii și alungă palpitațiile date de agitație. Usturoi, care ajută la menținerea presiunii în limite normale și la protecția vaselor. Vâsc, care îmbunătățește fluxul sanguin până la nivelul capului și al extremităților.
-Pune capul pe pernă cu grija făcută, nu cu frica în oase. Apasă pe link și comandă-l.
+Dacă se repetă, fă-ți și un control la inimă.
+Și pune pe noptieră Cardio Balance. Trei plante într-o singură capsulă. Una pentru palpitațiile date de agitație: păducelul. Una pentru presiune și vase: usturoiul. Și una pentru sângele care trebuie să ajungă bine până la cap, la mâini și la picioare: vâscul.
+Vrei să pui capul pe pernă și să dormi nopțile legate, ca un om liniștit? Apasă pe link și comandă-l.
