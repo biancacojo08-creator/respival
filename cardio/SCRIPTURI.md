@@ -1,28 +1,28 @@
-# Cardio Balance – 3 video-uri cu doctorul mic (jos stânga, tot video-ul), fără preț, pe hook-urile clientului
+# Cardio Balance – 3 video-uri cu doctorul mic (jos stânga, tot video-ul), fără preț, pe hook-urile clientului, ton serios
 
 ## 1. Ce ar lua un cardiolog
-Am întrebat un cardiolog ce ar lua el după șaizeci de ani. Răspunsul m-a surprins. Mi-a zis: pantofii.
-Atât. Îi iau și ies la plimbare. Eu mă așteptam la ceva în latină.
-Că tu ce iei după șaizeci de ani? Telecomanda. Încă o felie de slană. Și liftul, până la etajul unu.
-Iar inima trage după tine, ca un cal la o căruță plină. Și tu te mai și sui deasupra.
-Deci pantofii îi iei tu. De la noi iei Cardio Balance, de la Novensa. Usturoi, păducel și vâsc, într-o capsulă. Păducelul susține funcționarea normală a inimii.
-Iei deja pastile de inimă? Întreabă-ți întâi medicul.
-Apasă pe link și comandă-l. Și pune pantofii la ușă.
+Am întrebat un cardiolog ce ar lua el după șaizeci de ani. Răspunsul m-a surprins. Nu mi-a zis niciun medicament. Mi-a zis: mersul pe jos. Treizeci de minute, în fiecare zi.
+Pentru că după șaizeci de ani vasele de sânge se întăresc. Inima trebuie să împingă mai tare ca să ducă sângele până la degete.
+Tu simți asta ca oboseală. Urci un etaj și te oprești. Și îți spui că e vârsta.
+Nu aștepta să te oprească ea de tot. Mișcă-te zilnic și ai grijă de inimă zilnic.
+Pentru asta am făcut Cardio Balance, de la Novensa. Păducelul susține funcționarea normală a inimii. Usturoiul și vâscul sunt folosite tradițional pentru circulație.
+Dacă iei deja pastile de inimă, întreabă-ți întâi medicul.
+Apasă pe link și comandă-l. Inima ta muncește și acum, cât mă asculți.
 
 ## 2. Ce nu mi-a spus nimeni până la 65 de ani
-Medicul meu cardiolog mi-a spus un lucru pe care nimeni nu mi-l spusese până la șaizeci și cinci de ani. Da, și doctorii au cardiolog.
-Mi-a zis: tensiunea mare nu doare. De-aia e periculoasă.
-Măseaua urlă. Genunchiul scârțâie când plouă. Tensiunea tace și strică pe la spate, ca un musafir care zâmbește și-ți fură lingurițele.
-Iar tu zici: n-am nimic, că nu mă doare nimic. Exact asta vrea și ea să crezi.
-Scoate tensiometrul din sertar. Nu e bibelou. Dacă-ți arată mult, mergi la medic.
-Iar pentru grija de zi cu zi e Cardio Balance, de la Novensa. Cu usturoi, păducel și vâsc, pentru inimă și circulație. Dacă iei tratament, arată-i medicului eticheta.
-Apasă pe link și comandă-l. Și numără-ți lingurițele.
+Medicul meu cardiolog mi-a spus un lucru pe care nimeni nu mi-l spusese până la șaizeci și cinci de ani. Tensiunea mare, de cele mai multe ori, nu doare.
+Poți să o ai ani la rând și să te simți bine. În timpul ăsta, ea apasă pe vase, pe inimă, pe creier și pe rinichi. În fiecare oră, și noaptea, când dormi.
+De-aia atâția oameni spun: n-am avut nimic, a venit din senin. Nu a venit din senin. Doar că nu s-a uitat nimeni.
+Măsoară-ți tensiunea chiar azi. Dacă e mare, mergi la medic, nu amâna.
+Iar pentru grija de zi cu zi ai Cardio Balance, de la Novensa. Usturoi, păducel și vâsc, plante folosite de generații pentru inimă și circulație.
+Nu înlocuiește tratamentul. Dacă iei pastile, arată-i medicului eticheta.
+Apasă pe link și comandă-l. Nu aștepta să te doară.
 
-## 3. Inima nu iese la pensie
-Ce nu-ți spune nimeni despre inimă după pensie? Că ai ieșit doar tu. Ea nu.
-Tu ai primit flori, diplomă și tort. Ea a primit tortul.
-Bate tot de o sută de mii de ori pe zi. Fără concediu, fără spor de vechime. Iar tu te-ai mutat pe canapea și zici că te odihnești.
-Înainte alergai după autobuz. Acum alergi după telecomandă. Și te miri că obosești până la poartă.
-Ea nu-ți cere pensie. Îți cere puțină grijă.
-Asta e Cardio Balance, de la Novensa. Usturoi, păducel și vâsc. Susține inima și circulația. Îl ții lângă cafea și nu-l uiți. Dacă obosești din nimic sau iei pastile, treci întâi pe la medic.
-Apasă pe link și comandă-l. Măcar atâta spor să primească și ea.
+## 3. Ce nu-ți spune nimeni după pensie
+Ce nu-ți spune nimeni despre inimă după pensie? Că atunci începe să slăbească cel mai repede, dacă te oprești din mișcare.
+Ani de zile ai mers la serviciu, ai urcat scări, ai stat în picioare. Apoi, dintr-odată, stai. Iar inima e un mușchi. Dacă nu o folosești, pierde din putere.
+La început obosești la piață. Apoi la scări. Apoi nu mai ieși din casă, și crezi că așa e la bătrânețe.
+Nu e obligatoriu să fie așa. Ieși zilnic, mănâncă mai puțin sărat și fă-ți analizele.
+Și ajut-o în fiecare zi cu Cardio Balance, de la Novensa. Păducelul susține funcționarea normală a inimii, iar usturoiul și vâscul sunt folosite tradițional pentru circulație.
+Dacă obosești din nimic sau iei tratament, mergi întâi la medic.
+Apasă pe link și comandă-l. Ai muncit o viață. Ai grijă de inima care te-a dus până aici.
