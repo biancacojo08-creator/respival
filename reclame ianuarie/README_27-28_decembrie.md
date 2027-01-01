@@ -9,3 +9,4 @@
 | novokids_animatii_6 | NovoKids Somn Liniștit | 6 video-uri UGC + animații (k1–k6; k1 și k5 cu medicul animat), adăugate pe 29 decembrie |
 | ulei_antifungic_3 | Ulei Anti-Fungic | 3 video-uri cu animații, fără preț (ulei_1 cu medicul animat), adăugate pe 30 decembrie |
 | masca_vendis_hair_3 | Mască Vendis Hair | 3 video-uri UGC + animații, fără preț, adăugate pe 30 decembrie |
+| cardio_animatii_5 | Cardio Balance | 5 video-uri cu animații, fără preț (1, 3, 4 și 5 cu medicul animat; în 2 vorbește placa din arteră), adăugate pe 1 ianuarie |
