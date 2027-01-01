@@ -1,13 +1,12 @@
 # Cardio Balance – 3 video-uri cu doctorul mic (jos stânga, tot video-ul), fără preț, pe hook-urile clientului, ton serios
 
-## 1. Ce ar lua un cardiolog
-Am întrebat un cardiolog ce ar lua el după șaizeci de ani. Răspunsul m-a surprins. Nu mi-a zis niciun medicament. Mi-a zis: mersul pe jos. Treizeci de minute, în fiecare zi.
-Pentru că după șaizeci de ani vasele de sânge se întăresc. Inima trebuie să împingă mai tare ca să ducă sângele până la degete.
-Tu simți asta ca oboseală. Urci un etaj și te oprești. Și îți spui că e vârsta.
-Nu aștepta să te oprească ea de tot. Mișcă-te zilnic și ai grijă de inimă zilnic.
-Pentru asta am făcut Cardio Balance, de la Novensa. Păducelul susține funcționarea normală a inimii. Usturoiul și vâscul sunt folosite tradițional pentru circulație.
-Dacă iei deja pastile de inimă, întreabă-ți întâi medicul.
-Apasă pe link și comandă-l. Inima ta muncește și acum, cât mă asculți.
+## 1. Ce ar lua un cardiolog (textul clientului; fără „apăsarea din piept" și fără recomandarea plantelor de către cardiolog)
+Am întrebat un cardiolog ce ar lua el după șaizeci de ani. Răspunsul m-a surprins.
+Mă așteptam să-mi recomande un pumn de pastile de sinteză sau cine știe ce tratament complicat. Dar mi-a zis verde-n față: După șaizeci de ani, vasele de sânge nu mai iartă nimic. Dacă nu le ajuți să rămână curate și elastice, inima ta trage ca un motor vechi la deal. Ticăi pe un ceas care se grăbește.
+Și știți ce am găsit eu? Trei lucruri simple: usturoi, păducel și vâsc.
+Așa am căutat și am dat peste Cardio Balance. Le are pe toate trei concentrate într-o singură capsulă.
+Usturoiul ține tensiunea la locul ei și ajută cu colesterolul. Păducelul dă putere inimii și alungă durerea de după cap. Vâscul redă elasticitatea vaselor și lasă sângele să circule liber până-n degete.
+Nu mai așteptați până când fiecare rând de scări devine o luptă sau până când vă ia amețeala la fiecare schimbare de vreme. Apasă pe link și comandă-l.
 
 ## 2. Ce nu mi-a spus nimeni până la 65 de ani
 Medicul meu cardiolog mi-a spus un lucru pe care nimeni nu mi-l spusese până la șaizeci și cinci de ani. Tensiunea mare, de cele mai multe ori, nu doare.
