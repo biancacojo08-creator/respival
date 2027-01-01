@@ -26,7 +26,7 @@ Nu e obligatoriu să fie așa. Ieși zilnic, mănâncă mai puțin sărat și f�
 Dacă obosești din nimic sau iei tratament, mergi întâi la medic.
 Apasă pe link și comandă-l. Ai muncit o viață. Ai grijă de inima care te-a dus până aici.
 
-## 4. Placa din artera ta (vorbește placa; de aprobat)
+## 4. Placa din artera ta (vorbește placa; aprobat)
 Nu închide. Eu sunt placa din artera ta. Stau aici de douăzeci de ani și tu nici nu știi că exist.
 Nu te dor. Nu te înțep. De-aia îți plac. Am început mică, cât un fir de nisip. Apoi tu m-ai hrănit. Țigară, prăjeli, sare, canapea. Și eu am crescut, strat după strat.
 Acum sângele se strecoară pe lângă mine. Inima ta împinge tot mai tare. Tu obosești pe scări și zici că e vârsta. Nu e numai vârsta. Poate sunt eu.
@@ -36,21 +36,21 @@ Cardio Balance. Usturoi, păducel și vâsc. Pentru inimă și circulație. Nu, 
 Eu trăiesc din nepăsarea ta. Dacă începi să ai grijă, mie mi se termină liniștea.
 Nu apăsa pe link. Te rog. Nu-l comanda.
 
-## 5. Trei noaptea (textul clientului, formula schimbată; doctorul mic; de aprobat)
+## 5. Trei noaptea (textul clientului, formula schimbată; doctorul mic; aprobat)
 Dacă te-ai trezit măcar o dată la trei noaptea leoarcă de transpirație și cu inima bătând ca un ciocan în piept, știi exact frica aia.
 Stai pe marginea patului în întuneric, respiri greu și-ți simți pulsul direct în gât și în urechi. Te cuprinde o neliniște din aia rece și primul gând e: oare acum mi se întâmplă ceva rău?
 Așa trăiesc mulți, aproape noapte de noapte. Li-e groază să mai adoarmă. Până când înțeleg că inima și vasele de sânge transmit semnale clare că sunt suprasolicitate.
 Și începe cu Cardio Balance. Păducelul e planta inimii agitate: domolește bătăile alea haotice. Lângă el, vâscul și usturoiul relaxează vasele de sânge, ca să nu mai simți presiunea cum îți urcă la cap.
 Vrei să dormi iar nopțile legate? Fără să te trezești speriat, ud leoarcă și cu frica-n oase? Nu vă mai chinuiți crezând că așa e bătrânețea. Apasă pe link și comandă-l.
 
-## 6. Menghina după cap (textul clientului, formula schimbată; doctorul mic; de aprobat)
+## 6. Menghina după cap (textul clientului, formula schimbată; doctorul mic; aprobat)
 Când simți că te strânge o menghină după cap și ceafa îți arde ca de plumb, corpul tău trage un semnal de alarmă uriaș.
 Tu nu bagi de seamă. Zici că-i de la vreme, că ai stat în curent sau că te-ai enervat. Dar când apare și agitația aia ciudată, care nu te lasă să stai locului, nu mai e de glumit. Poate fi presiunea sângelui, care forțează în vase rigide.
 Nu poți trăi cu spaima că în orice moment poate ceda ceva. Caută ceva curat, din plante: Cardio Balance.
 Formula e concentrată. Începe cu usturoiul, care ajută tensiunea și circulația. Vâscul are grijă de elasticitatea arterelor, ca sângele să curgă lin, nu cu smucituri. Iar păducelul calmează ritmul inimii și topește starea aia de agitație interioară.
 Vrei să dormi iar nopțile legate? Apasă pe link și comandă-l.
 
-## 7. Seara pe pernă (textul clientului, formula schimbată; doctorul mic; de aprobat)
+## 7. Seara pe pernă (textul clientului, formula schimbată; doctorul mic; aprobat)
 Cel mai greu e seara. În momentul în care pui capul pe pernă, începe coșmarul.
 În loc să adormi, auzi cum îți bate inima în urechi. Zvâc, zvâc, zvâc. Încep transpirațiile, o căldură ciudată după ceafă și o stare de neliniște inexplicabilă, de parcă urmează să se întâmple o nenorocire. Te foiești de pe o parte pe alta până la ziuă.
 Îți zici că nu se mai poate. Copiii au nevoie de tine întreg, nu speriat și bolnav.
