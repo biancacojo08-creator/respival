@@ -13,3 +13,4 @@
 | cardio_poze_6 | Cardio Balance | 6 poze statice 1080x1080, fără preț, în stilul „Tensiunea mare nu doare”, adăugate pe 1 ianuarie |
 | powerman_animatii_3 | Power Man | 3 video-uri cu animații, fără preț (1 și 3 cu medicul animat; în 2 vorbește Oboseala), adăugate pe 1 ianuarie |
 | powerman_poze_2 | Power Man | 2 poze statice, fără preț (O elimină / Întărește-te ca piatra), adăugate pe 1 ianuarie |
+| produse_poze_24 | 12 produse (fără Cardio și cremă) | 24 de poze statice 1080x1080, câte 2 pe produs, fără preț, în stilul „Tensiunea mare nu doare”, adăugate pe 1 ianuarie |
