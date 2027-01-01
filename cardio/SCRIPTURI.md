@@ -1,26 +1,28 @@
-# Cardio Balance – 3 video-uri cu doctorul mic (jos stânga, tot video-ul), fără preț
+# Cardio Balance – 3 video-uri cu doctorul mic (jos stânga, tot video-ul), fără preț, pe hook-urile clientului
 
-## 1. Te prefaci că te uiți la telefon
-Te oprești la etajul doi și te prefaci că te uiți la telefon? Te-am prins. Nu citești niciun mesaj. Îți tragi sufletul.
-Inima ta bate de o sută de mii de ori pe zi. Fără concediu, fără sâmbete libere. Iar tu ce-i dai? Sare, țigări și canapea.
-Apoi zici că blocul are scările prea abrupte. Scările sunt la fel de treizeci de ani. Tu nu mai ești la fel.
-Asta e Cardio Balance, de la Novensa. Usturoi, păducel și vâsc, într-o capsulă. Păducelului i se zice planta inimii și susține funcționarea ei normală.
-Îl iei zilnic, cu un pahar cu apă. Și mai lași liftul din când în când. Dacă gâfâi din senin, mergi întâi la un control.
-Apasă pe link și comandă-l. Și lasă telefonul, că n-ai niciun mesaj.
+## 1. Ce ar lua un cardiolog
+Am întrebat un cardiolog ce ar lua el după șaizeci de ani. Răspunsul m-a surprins. Mi-a zis: pantofii.
+Atât. Îi iau și ies la plimbare. Eu mă așteptam la ceva în latină.
+Că tu ce iei după șaizeci de ani? Telecomanda. Încă o felie de slană. Și liftul, până la etajul unu.
+Iar inima trage după tine, ca un cal la o căruță plină. Și tu te mai și sui deasupra.
+Deci pantofii îi iei tu. De la noi iei Cardio Balance, de la Novensa. Usturoi, păducel și vâsc, într-o capsulă. Păducelul susține funcționarea normală a inimii.
+Iei deja pastile de inimă? Întreabă-ți întâi medicul.
+Apasă pe link și comandă-l. Și pune pantofii la ușă.
 
-## 2. Slănina s-a mutat
-Ai mâncat sarmale, cârnați și slănină trei săptămâni? Unde crezi că s-au dus? Nu toate s-au dus în burtă.
-O parte s-au mutat în vasele tale de sânge. Și-au adus și mobila. Iar inima împinge sângele pe acolo ca printr-o țeavă înfundată.
-Tu zici: las', că țin post în martie. Inima ta nu știe ce-i aia martie. Ea împinge acum.
-Asta e Cardio Balance, de la Novensa. Cu usturoi, păducel și vâsc, plante folosite din bătrâni pentru inimă și circulație.
-Nu, nu șterge slănina cu buretele. Nimic nu face asta. Dar pui mai puțină sare, te miști și ai grijă de inimă zilnic, nu doar de Paște. Iei deja pastile de inimă? Întreabă-ți întâi medicul.
-Apasă pe link și comandă-l. Slănina a stat destul fără chirie.
+## 2. Ce nu mi-a spus nimeni până la 65 de ani
+Medicul meu cardiolog mi-a spus un lucru pe care nimeni nu mi-l spusese până la șaizeci și cinci de ani. Da, și doctorii au cardiolog.
+Mi-a zis: tensiunea mare nu doare. De-aia e periculoasă.
+Măseaua urlă. Genunchiul scârțâie când plouă. Tensiunea tace și strică pe la spate, ca un musafir care zâmbește și-ți fură lingurițele.
+Iar tu zici: n-am nimic, că nu mă doare nimic. Exact asta vrea și ea să crezi.
+Scoate tensiometrul din sertar. Nu e bibelou. Dacă-ți arată mult, mergi la medic.
+Iar pentru grija de zi cu zi e Cardio Balance, de la Novensa. Cu usturoi, păducel și vâsc, pentru inimă și circulație. Dacă iei tratament, arată-i medicului eticheta.
+Apasă pe link și comandă-l. Și numără-ți lingurițele.
 
-## 3. Mașina la service, inima la noroc
-Mașinii îi schimbi uleiul la zece mii de kilometri. Inimii când i-ai făcut ultima revizie?
-La mașină, dacă se aprinde un bec, nu dormi noaptea. Când obosești din nimic, zici că-i de la vreme.
-Motorul ăsta merge de cincizeci de ani fără oprire. Și pe el nu-l găsești la dezmembrări.
-Așa că fă-i revizia. Întâi tensiunea și analizele, la medic. Apoi grija de zi cu zi.
-Asta e Cardio Balance, de la Novensa. Usturoi, păducel și vâsc. Susține inima și circulația. Un borcan are șaizeci de capsule și îl ții lângă cafea, ca să nu uiți.
-Dacă iei deja tratament, arată-i medicului eticheta.
-Apasă pe link și comandă-l. Mașina mai poate aștepta. Inima nu.
+## 3. Inima nu iese la pensie
+Ce nu-ți spune nimeni despre inimă după pensie? Că ai ieșit doar tu. Ea nu.
+Tu ai primit flori, diplomă și tort. Ea a primit tortul.
+Bate tot de o sută de mii de ori pe zi. Fără concediu, fără spor de vechime. Iar tu te-ai mutat pe canapea și zici că te odihnești.
+Înainte alergai după autobuz. Acum alergi după telecomandă. Și te miri că obosești până la poartă.
+Ea nu-ți cere pensie. Îți cere puțină grijă.
+Asta e Cardio Balance, de la Novensa. Usturoi, păducel și vâsc. Susține inima și circulația. Îl ții lângă cafea și nu-l uiți. Dacă obosești din nimic sau iei pastile, treci întâi pe la medic.
+Apasă pe link și comandă-l. Măcar atâta spor să primească și ea.
