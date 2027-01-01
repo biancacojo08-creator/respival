@@ -25,3 +25,13 @@ Nu e obligatoriu să fie așa. Ieși zilnic, mănâncă mai puțin sărat și f�
 Și ajut-o în fiecare zi cu Cardio Balance, de la Novensa. Păducelul susține funcționarea normală a inimii, iar usturoiul și vâscul sunt folosite tradițional pentru circulație.
 Dacă obosești din nimic sau iei tratament, mergi întâi la medic.
 Apasă pe link și comandă-l. Ai muncit o viață. Ai grijă de inima care te-a dus până aici.
+
+## 4. Placa din artera ta (vorbește placa; de aprobat)
+Nu închide. Eu sunt placa din artera ta. Stau aici de douăzeci de ani și tu nici nu știi că exist.
+Nu te dor. Nu te înțep. De-aia îți plac. Am început mică, cât un fir de nisip. Apoi tu m-ai hrănit. Țigară, prăjeli, sare, canapea. Și eu am crescut, strat după strat.
+Acum sângele se strecoară pe lângă mine. Inima ta împinge tot mai tare. Tu obosești pe scări și zici că e vârsta. Nu e numai vârsta. Poate sunt eu.
+Și știi ce îmi place cel mai mult? Că nu-ți faci analizele. Cât timp nu mă caută nimeni, eu stau liniștită.
+Stai. Ce e asta? Cine a intrat?
+Cardio Balance. Usturoi, păducel și vâsc. Pentru inimă și circulație. Nu, nu-mi place deloc. Că după capsulă vin și plimbările. Și mai puțină sare. Și medicul, cu analizele lui.
+Eu trăiesc din nepăsarea ta. Dacă începi să ai grijă, mie mi se termină liniștea.
+Nu apăsa pe link. Te rog. Nu-l comanda.
